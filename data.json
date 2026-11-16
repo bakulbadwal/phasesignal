@@ -46,16 +46,296 @@
   ],
   "trials": [
     {
-      "nctId": "NCT07546500",
-      "title": "A Study of Azenosertib (ZN-c3) Versus Investigator's Choice Chemotherapy in Subjects With Platinum-Resistant High-Grade Serous Ovarian, Primary Peritoneal, or Fallopian Tube Cancers Positive for Cyclin E1 Protein Expression",
+      "nctId": "NCT06960707",
+      "title": "Two Versus One Week Breast Radiotherapy (RT)",
       "therapeuticArea": "Oncology",
-      "condition": "Ovarian Cancer",
+      "condition": "Breast Cancer",
       "phase": "Phase 3",
-      "sponsor": "K-Group, Beta, Inc., a wholly owned subsidiary of Zentalis Pharmaceuticals, Inc",
+      "sponsor": "Weill Medical College of Cornell University",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 400,
+      "startDate": "2025-04-29",
+      "primaryCompletionDate": "2030-12-31",
+      "baseRate": 0.37,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 4,
+        "timeline": 2,
+        "competitiveDensity": 2
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (400) is within the typical range for Phase 3.",
+        "timeline": "Planned duration (~68 months) is unusually long \u2014 longer timelines carry more execution risk.",
+        "competitiveDensity": "2450 actively recruiting trials exist for this condition \u2014 a crowded field."
+      },
+      "competitiveTrialCount": 2450,
+      "adjustedProbability": 0.362
+    },
+    {
+      "nctId": "NCT07050771",
+      "title": "Comprehensive Multimodal Prehabilitation Alone or With Neoadjuvant Therapy Before Major Cancer Surgery",
+      "therapeuticArea": "Oncology",
+      "condition": "Hepatopancreaticobiliary (HPB) Malignancy",
+      "phase": "Phase 2",
+      "sponsor": "The Methodist Hospital Research Institute",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 148,
+      "startDate": "2025-08-14",
+      "primaryCompletionDate": "2027-07-01",
+      "baseRate": 0.283,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 4,
+        "timeline": 4,
+        "competitiveDensity": 4
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (148) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~23 months) is within a normal range for this phase.",
+        "competitiveDensity": "Only 1 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
+      },
+      "competitiveTrialCount": 1,
+      "adjustedProbability": 0.305
+    },
+    {
+      "nctId": "NCT06450314",
+      "title": "Decreasing Treatment for Metastatic HER2-Positive Breast Cancer With Undectable Cancer Levels in Blood Tests.",
+      "therapeuticArea": "Oncology",
+      "condition": "Metastatic Breast Cancer",
+      "phase": "Phase 2",
+      "sponsor": "UNICANCER",
       "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 420,
-      "startDate": "2026-04-17",
-      "primaryCompletionDate": "2028-05-31",
+      "enrollment": 170,
+      "startDate": "2025-01-25",
+      "primaryCompletionDate": "2027-12-15",
+      "baseRate": 0.283,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "factorScores": {
+        "sponsorProfile": 4,
+        "trialDesign": 4,
+        "timeline": 4,
+        "competitiveDensity": 2
+      },
+      "factorNotes": {
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (170) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~35 months) is within a normal range for this phase.",
+        "competitiveDensity": "659 actively recruiting trials exist for this condition \u2014 a crowded field."
+      },
+      "competitiveTrialCount": 659,
+      "adjustedProbability": 0.298
+    },
+    {
+      "nctId": "NCT07389616",
+      "title": "A Clinical Trial of Cidabenamine Plus Azacitidine to Prevent Post-Transplant Progression in High-Risk Peripheral T-Cell Lymphoma",
+      "therapeuticArea": "Oncology",
+      "condition": "Peripheral T Cell Lymphoma",
+      "phase": "Phase 3",
+      "sponsor": "Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 40,
+      "startDate": "2026-02-01",
+      "primaryCompletionDate": "2028-02-01",
+      "baseRate": 0.37,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 2,
+        "timeline": 4,
+        "competitiveDensity": 3
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (40) is notably small for Phase 3 \u2014 may limit statistical power.",
+        "timeline": "Planned duration (~24 months) is within a normal range for this phase.",
+        "competitiveDensity": "153 actively recruiting trials exist for this condition \u2014 moderately competitive."
+      },
+      "competitiveTrialCount": 153,
+      "adjustedProbability": 0.37
+    },
+    {
+      "nctId": "NCT06295952",
+      "title": "A Study of Pasireotide in People With Prolactinoma",
+      "therapeuticArea": "Oncology",
+      "condition": "Prolactin-Producing Pituitary Tumor",
+      "phase": "Phase 2",
+      "sponsor": "Memorial Sloan Kettering Cancer Center",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 10,
+      "startDate": "2024-02-27",
+      "primaryCompletionDate": "2027-02",
+      "baseRate": 0.283,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "factorScores": {
+        "sponsorProfile": 4,
+        "trialDesign": 2,
+        "timeline": 4,
+        "competitiveDensity": 4
+      },
+      "factorNotes": {
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (10) is notably small for Phase 2 \u2014 may limit statistical power.",
+        "timeline": "Planned duration (~36 months) is within a normal range for this phase.",
+        "competitiveDensity": "Only 1 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
+      },
+      "competitiveTrialCount": 1,
+      "adjustedProbability": 0.298
+    },
+    {
+      "nctId": "NCT05335928",
+      "title": "Abatacept in Immune Checkpoint Inhibitor Myocarditis",
+      "therapeuticArea": "Oncology",
+      "condition": "Myocarditis Acute",
+      "phase": "Phase 3",
+      "sponsor": "Massachusetts General Hospital",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 390,
+      "startDate": "2022-07-02",
+      "primaryCompletionDate": "2029-04-09",
+      "baseRate": 0.37,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 4,
+        "timeline": 2,
+        "competitiveDensity": 4
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (390) is within the typical range for Phase 3.",
+        "timeline": "Planned duration (~81 months) is unusually long \u2014 longer timelines carry more execution risk.",
+        "competitiveDensity": "Only 16 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
+      },
+      "competitiveTrialCount": 16,
+      "adjustedProbability": 0.378
+    },
+    {
+      "nctId": "NCT06801665",
+      "title": "FMT+ QL1706+Bevacizumab+ XELOX as First-line Treatment for Advanced MSS-type Colorectal Cancer With Liver Metastasis",
+      "therapeuticArea": "Oncology",
+      "condition": "Colorectal Cancer Liver Metastasis",
+      "phase": "Phase 2",
+      "sponsor": "Hua Jiang",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 30,
+      "startDate": "2025-04-17",
+      "primaryCompletionDate": "2027-02-01",
+      "baseRate": 0.283,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "factorScores": {
+        "sponsorProfile": 4,
+        "trialDesign": 2,
+        "timeline": 4,
+        "competitiveDensity": 3
+      },
+      "factorNotes": {
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (30) is notably small for Phase 2 \u2014 may limit statistical power.",
+        "timeline": "Planned duration (~22 months) is within a normal range for this phase.",
+        "competitiveDensity": "137 actively recruiting trials exist for this condition \u2014 moderately competitive."
+      },
+      "competitiveTrialCount": 137,
+      "adjustedProbability": 0.29
+    },
+    {
+      "nctId": "NCT05561634",
+      "title": "Radiotherapy by Sonic Hedgehog Pathway Inhibitors in Basal Cell Carcinoma",
+      "therapeuticArea": "Oncology",
+      "condition": "Basal Cell Carcinoma",
+      "phase": "Phase 2",
+      "sponsor": "University Hospital, Lille",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 82,
+      "startDate": "2023-06-20",
+      "primaryCompletionDate": "2029-06-20",
+      "baseRate": 0.283,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 4,
+        "timeline": 2,
+        "competitiveDensity": 3
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (82) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~72 months) is unusually long \u2014 longer timelines carry more execution risk.",
+        "competitiveDensity": "54 actively recruiting trials exist for this condition \u2014 moderately competitive."
+      },
+      "competitiveTrialCount": 54,
+      "adjustedProbability": 0.283
+    },
+    {
+      "nctId": "NCT06768164",
+      "title": "Quality of Life After Billroth II or Roux-en-Y for Gastric Cancer",
+      "therapeuticArea": "Oncology",
+      "condition": "Gastric (Cardia, Body) Cancer",
+      "phase": "Phase 3",
+      "sponsor": "Assistance Publique - H\u00f4pitaux de Paris",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 250,
+      "startDate": "2026-03-20",
+      "primaryCompletionDate": "2031-04",
+      "baseRate": 0.37,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "factorScores": {
+        "sponsorProfile": 4,
+        "trialDesign": 4,
+        "timeline": 2,
+        "competitiveDensity": 4
+      },
+      "factorNotes": {
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (250) is within the typical range for Phase 3.",
+        "timeline": "Planned duration (~61 months) is unusually long \u2014 longer timelines carry more execution risk.",
+        "competitiveDensity": "Only 6 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
+      },
+      "competitiveTrialCount": 6,
+      "adjustedProbability": 0.385
+    },
+    {
+      "nctId": "NCT06873763",
+      "title": "Nelmastobart in Combination With Trifluridine/ Tipiracil and Bevacizumab in Metastatic/ Recurrent Colorectal Cancer",
+      "therapeuticArea": "Oncology",
+      "condition": "Metastatic Colorectal Cancer (CRC)",
+      "phase": "Phase 2",
+      "sponsor": "STCube, Inc.",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 52,
+      "startDate": "2025-06-09",
+      "primaryCompletionDate": "2025-12",
+      "baseRate": 0.283,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "factorScores": {
+        "sponsorProfile": 4,
+        "trialDesign": 4,
+        "timeline": 4,
+        "competitiveDensity": 2
+      },
+      "factorNotes": {
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (52) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~6 months) is within a normal range for this phase.",
+        "competitiveDensity": "433 actively recruiting trials exist for this condition \u2014 a crowded field."
+      },
+      "competitiveTrialCount": 433,
+      "adjustedProbability": 0.298
+    },
+    {
+      "nctId": "NCT07154706",
+      "title": "Phase 3 Study of Taletrectinib vs Placebo as an Adjuvant Therapy in ROS1 Positive NSCLC (TRUST-IV)",
+      "therapeuticArea": "Oncology",
+      "condition": "Non-small Cell Lung Cancer (NSCLC)",
+      "phase": "Phase 3",
+      "sponsor": "Nuvation Bio Inc.",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 180,
+      "startDate": "2025-08-21",
+      "primaryCompletionDate": "2030-08-30",
       "baseRate": 0.37,
       "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
       "factorScores": {
@@ -66,108 +346,80 @@
       },
       "factorNotes": {
         "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (420) is within the typical range for Phase 3.",
-        "timeline": "Planned duration (~25 months) is within a normal range for this phase.",
-        "competitiveDensity": "778 actively recruiting trials exist for this condition \u2014 a crowded field."
+        "trialDesign": "Enrollment target (180) is within the typical range for Phase 3.",
+        "timeline": "Planned duration (~60 months) is within a normal range for this phase.",
+        "competitiveDensity": "1283 actively recruiting trials exist for this condition \u2014 a crowded field."
       },
-      "competitiveTrialCount": 778,
+      "competitiveTrialCount": 1283,
       "adjustedProbability": 0.385
     },
     {
-      "nctId": "NCT03484299",
-      "title": "Chemotherapy and Irreversible Electroporation in the Treatment of Advanced Pancreatic Adenocarcinoma",
+      "nctId": "NCT07110584",
+      "title": "Dose Escalation and Dose Expansion Study of MDX2004 in Participants With Advanced Tumors",
       "therapeuticArea": "Oncology",
-      "condition": "Pancreas Cancer",
-      "phase": "Phase 1",
-      "sponsor": "University of Louisville",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 20,
-      "startDate": "2018-05-30",
-      "primaryCompletionDate": "2026-07-31",
-      "baseRate": 0.409,
+      "condition": "Advanced Tumors",
+      "phase": "Phase 2",
+      "sponsor": "ModeX Therapeutics, An OPKO Health Company",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 235,
+      "startDate": "2025-10-01",
+      "primaryCompletionDate": "2031-06-30",
+      "baseRate": 0.283,
       "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
       "factorScores": {
-        "sponsorProfile": 3,
+        "sponsorProfile": 4,
         "trialDesign": 4,
         "timeline": 2,
         "competitiveDensity": 2
       },
       "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (20) is within the typical range for Phase 1.",
-        "timeline": "Planned duration (~98 months) is unusually long \u2014 longer timelines carry more execution risk.",
-        "competitiveDensity": "888 actively recruiting trials exist for this condition \u2014 a crowded field."
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (235) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~68 months) is unusually long \u2014 longer timelines carry more execution risk.",
+        "competitiveDensity": "3854 actively recruiting trials exist for this condition \u2014 a crowded field."
       },
-      "competitiveTrialCount": 888,
-      "adjustedProbability": 0.401
+      "competitiveTrialCount": 3854,
+      "adjustedProbability": 0.283
     },
     {
-      "nctId": "NCT06859684",
-      "title": "Hepatic Arterial Infusion Chemotherapy (HAIC) Combined With Durvalumab and Lenvatinib in Patients With Locally Advanced or Metastatic Intrahepatic Cholangiocarcinoma: a Phase 2 Study(HAIC-quad Trial)",
+      "nctId": "NCT07144852",
+      "title": "Study of Reformulated Levulan Kerastick Plus PDT for Actinic Keratosis on Upper Extremities",
       "therapeuticArea": "Oncology",
-      "condition": "Intrahepatic Cholangiocarcinoma (Icc)",
-      "phase": "Phase 2",
-      "sponsor": "West China Hospital",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 25,
-      "startDate": "2025-03-01",
-      "primaryCompletionDate": "2026-09-06",
-      "baseRate": 0.283,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
-      "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 2,
-        "timeline": 4,
-        "competitiveDensity": 4
-      },
-      "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (25) is notably small for Phase 2 \u2014 may limit statistical power.",
-        "timeline": "Planned duration (~18 months) is within a normal range for this phase.",
-        "competitiveDensity": "Only 27 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
-      },
-      "competitiveTrialCount": 27,
-      "adjustedProbability": 0.29
-    },
-    {
-      "nctId": "NCT07591155",
-      "title": "A Study of BL-ARC002 in Patients With Locally Advanced or Metastatic Solid Tumors",
-      "therapeuticArea": "Oncology",
-      "condition": "Solid Tumors",
-      "phase": "Phase 1",
-      "sponsor": "Sichuan Baili Pharmaceutical Co., Ltd.",
+      "condition": "Actinic Keratosis",
+      "phase": "Phase 3",
+      "sponsor": "Sun Pharmaceutical Industries, Inc.",
       "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 22,
-      "startDate": "2026-05-13",
-      "primaryCompletionDate": "2027-12",
-      "baseRate": 0.409,
+      "enrollment": 260,
+      "startDate": "2025-11-29",
+      "primaryCompletionDate": "2027-01",
+      "baseRate": 0.37,
       "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
       "factorScores": {
         "sponsorProfile": 4,
         "trialDesign": 4,
         "timeline": 4,
-        "competitiveDensity": 2
+        "competitiveDensity": 4
       },
       "factorNotes": {
         "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (22) is within the typical range for Phase 1.",
-        "timeline": "Planned duration (~19 months) is within a normal range for this phase.",
-        "competitiveDensity": "1970 actively recruiting trials exist for this condition \u2014 a crowded field."
+        "trialDesign": "Enrollment target (260) is within the typical range for Phase 3.",
+        "timeline": "Planned duration (~14 months) is within a normal range for this phase.",
+        "competitiveDensity": "Only 36 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
       },
-      "competitiveTrialCount": 1970,
-      "adjustedProbability": 0.424
+      "competitiveTrialCount": 36,
+      "adjustedProbability": 0.4
     },
     {
-      "nctId": "NCT06425926",
-      "title": "Safety and Tolerability Study of GIM-531 in Advanced Solid Tumors",
+      "nctId": "NCT06463665",
+      "title": "Efficacy & Safety of Olvimulogene Nanivacirepvec & Platinum-doublet + Physician's Choice of Immune Checkpoint Inhibitor Compared to Docetaxel in NSCL Cancer",
       "therapeuticArea": "Oncology",
-      "condition": "Melanoma Stage IV",
+      "condition": "Advanced Non-squamous Non-small-cell Lung Cancer",
       "phase": "Phase 2",
-      "sponsor": "Georgiamune Inc",
+      "sponsor": "Genelux Corporation",
       "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 117,
-      "startDate": "2024-05-09",
-      "primaryCompletionDate": "2026-12",
+      "enrollment": 142,
+      "startDate": "2024-09-26",
+      "primaryCompletionDate": "2027-02",
       "baseRate": 0.283,
       "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
       "factorScores": {
@@ -178,474 +430,418 @@
       },
       "factorNotes": {
         "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (117) is within the typical range for Phase 2.",
-        "timeline": "Planned duration (~31 months) is within a normal range for this phase.",
-        "competitiveDensity": "121 actively recruiting trials exist for this condition \u2014 moderately competitive."
+        "trialDesign": "Enrollment target (142) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~29 months) is within a normal range for this phase.",
+        "competitiveDensity": "141 actively recruiting trials exist for this condition \u2014 moderately competitive."
       },
-      "competitiveTrialCount": 121,
+      "competitiveTrialCount": 141,
       "adjustedProbability": 0.305
     },
     {
-      "nctId": "NCT07703878",
-      "title": "A Study to Evaluate the Safety and Antitumor Activity of GS-1206 in Adults With Solid Tumors",
+      "nctId": "NCT05783609",
+      "title": "Epcoritamab and Rituximab for First-line Follicular Lymphoma",
       "therapeuticArea": "Oncology",
-      "condition": "Solid Tumor",
-      "phase": "Phase 1",
-      "sponsor": "Gilead Sciences",
+      "condition": "Follicular Lymphoma",
+      "phase": "Phase 2",
+      "sponsor": "Reid Merryman, MD",
       "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 302,
-      "startDate": "2026-07-17",
-      "primaryCompletionDate": "2029-09",
-      "baseRate": 0.409,
+      "enrollment": 100,
+      "startDate": "2023-06-21",
+      "primaryCompletionDate": "2028-02",
+      "baseRate": 0.283,
       "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
       "factorScores": {
         "sponsorProfile": 4,
-        "trialDesign": 5,
+        "trialDesign": 4,
         "timeline": 4,
         "competitiveDensity": 2
       },
       "factorNotes": {
         "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (302) is large for Phase 1 \u2014 typically signals higher confidence investment.",
-        "timeline": "Planned duration (~38 months) is within a normal range for this phase.",
-        "competitiveDensity": "1970 actively recruiting trials exist for this condition \u2014 a crowded field."
+        "trialDesign": "Enrollment target (100) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~56 months) is within a normal range for this phase.",
+        "competitiveDensity": "235 actively recruiting trials exist for this condition \u2014 a crowded field."
       },
-      "competitiveTrialCount": 1970,
-      "adjustedProbability": 0.431
+      "competitiveTrialCount": 235,
+      "adjustedProbability": 0.298
     },
     {
-      "nctId": "NCT06345365",
-      "title": "MA+AZA Regimen for the Treatment of Newly Diagnosed Acute Myeloid Leukemia (AML)",
-      "therapeuticArea": "Oncology",
-      "condition": "Acute Myeloid Leukaemia",
+      "nctId": "NCT06095765",
+      "title": "Colchicine in Belgium in Patients With Coronary Artery Disease After Percutaneous Coronary Intervention",
+      "therapeuticArea": "Cardiovascular",
+      "condition": "Coronary Artery Disease",
       "phase": "Phase 3",
-      "sponsor": "Zhongnan Hospital",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 154,
-      "startDate": "2024-01-18",
-      "primaryCompletionDate": "2026-12-31",
-      "baseRate": 0.37,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "sponsor": "AZ Sint-Jan AV",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 2770,
+      "startDate": "2024-01-29",
+      "primaryCompletionDate": "2027-11-01",
+      "baseRate": 0.45,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
       "factorScores": {
-        "sponsorProfile": 3,
+        "sponsorProfile": 4,
         "trialDesign": 4,
         "timeline": 4,
         "competitiveDensity": 2
       },
       "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (154) is within the typical range for Phase 3.",
-        "timeline": "Planned duration (~35 months) is within a normal range for this phase.",
-        "competitiveDensity": "601 actively recruiting trials exist for this condition \u2014 a crowded field."
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (2770) is within the typical range for Phase 3.",
+        "timeline": "Planned duration (~46 months) is within a normal range for this phase.",
+        "competitiveDensity": "1248 actively recruiting trials exist for this condition \u2014 a crowded field."
       },
-      "competitiveTrialCount": 601,
-      "adjustedProbability": 0.378
+      "competitiveTrialCount": 1248,
+      "adjustedProbability": 0.465
     },
     {
-      "nctId": "NCT03952065",
-      "title": "IT or IA Infusion of PD1/PDL1/CTLA4 Inhibitors Versus IV for Immunotherapy of Head/Neck Cancers (HNC)",
-      "therapeuticArea": "Oncology",
-      "condition": "Head/Neck Neoplasm",
+      "nctId": "NCT05335928",
+      "title": "Abatacept in Immune Checkpoint Inhibitor Myocarditis",
+      "therapeuticArea": "Cardiovascular",
+      "condition": "Myocarditis Acute",
       "phase": "Phase 3",
-      "sponsor": "Second Affiliated Hospital of Guangzhou Medical University",
+      "sponsor": "Massachusetts General Hospital",
       "sponsorTier": "Academic/Institutional",
-      "enrollment": 200,
-      "startDate": "2019-01-01",
-      "primaryCompletionDate": "2029-01-01",
-      "baseRate": 0.37,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
+      "enrollment": 390,
+      "startDate": "2022-07-02",
+      "primaryCompletionDate": "2029-04-09",
+      "baseRate": 0.45,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
       "factorScores": {
         "sponsorProfile": 3,
         "trialDesign": 4,
         "timeline": 2,
+        "competitiveDensity": 4
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (390) is within the typical range for Phase 3.",
+        "timeline": "Planned duration (~81 months) is unusually long \u2014 longer timelines carry more execution risk.",
+        "competitiveDensity": "Only 16 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
+      },
+      "competitiveTrialCount": 16,
+      "adjustedProbability": 0.458
+    },
+    {
+      "nctId": "NCT05836987",
+      "title": "The Rhythm Evaluation for AntiCoagulaTion With Continuous Monitoring of Atrial Fibrillation",
+      "therapeuticArea": "Cardiovascular",
+      "condition": "Atrial Fibrillation",
+      "phase": "Phase 3",
+      "sponsor": "Johns Hopkins University",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 5350,
+      "startDate": "2023-07-13",
+      "primaryCompletionDate": "2029-07-31",
+      "baseRate": 0.45,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 5,
+        "timeline": 2,
         "competitiveDensity": 2
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (5350) is large for Phase 3 \u2014 typically signals higher confidence investment.",
+        "timeline": "Planned duration (~72 months) is unusually long \u2014 longer timelines carry more execution risk.",
+        "competitiveDensity": "516 actively recruiting trials exist for this condition \u2014 a crowded field."
+      },
+      "competitiveTrialCount": 516,
+      "adjustedProbability": 0.45
+    },
+    {
+      "nctId": "NCT04507178",
+      "title": "Improving Outcome in Subarachnoid Hemorrhage wIth Nadroparine",
+      "therapeuticArea": "Cardiovascular",
+      "condition": "Aneurysmal Subarachnoid Hemorrhage",
+      "phase": "Phase 2",
+      "sponsor": "Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA)",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 100,
+      "startDate": "2022-02-02",
+      "primaryCompletionDate": "2026-08-01",
+      "baseRate": 0.24,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
+      "factorScores": {
+        "sponsorProfile": 4,
+        "trialDesign": 4,
+        "timeline": 4,
+        "competitiveDensity": 4
+      },
+      "factorNotes": {
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (100) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~54 months) is within a normal range for this phase.",
+        "competitiveDensity": "Only 44 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
+      },
+      "competitiveTrialCount": 44,
+      "adjustedProbability": 0.27
+    },
+    {
+      "nctId": "NCT05292209",
+      "title": "RiLuzole to Reduce Atrial FIb Study Using Holter Monitoring",
+      "therapeuticArea": "Cardiovascular",
+      "condition": "Atrial Fibrillation Paroxysmal",
+      "phase": "Phase 2",
+      "sponsor": "University of Utah",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 78,
+      "startDate": "2022-06-15",
+      "primaryCompletionDate": "2024-10-30",
+      "baseRate": 0.24,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 4,
+        "timeline": 4,
+        "competitiveDensity": 3
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (78) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~28 months) is within a normal range for this phase.",
+        "competitiveDensity": "61 actively recruiting trials exist for this condition \u2014 moderately competitive."
+      },
+      "competitiveTrialCount": 61,
+      "adjustedProbability": 0.255
+    },
+    {
+      "nctId": "NCT06059664",
+      "title": "The EFfect of FinErenone in Kidney TransplantiOn Recipients: The EFFEKTOR Study",
+      "therapeuticArea": "Cardiovascular",
+      "condition": "Kidney Transplant; Complications",
+      "phase": "Phase 2",
+      "sponsor": "University of North Carolina, Chapel Hill",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 100,
+      "startDate": "2024-04-23",
+      "primaryCompletionDate": "2027-03-31",
+      "baseRate": 0.24,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 4,
+        "timeline": 4,
+        "competitiveDensity": 3
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (100) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~35 months) is within a normal range for this phase.",
+        "competitiveDensity": "145 actively recruiting trials exist for this condition \u2014 moderately competitive."
+      },
+      "competitiveTrialCount": 145,
+      "adjustedProbability": 0.255
+    },
+    {
+      "nctId": "NCT06030843",
+      "title": "The Treatment Effects of Empagliflozin on Renal Outcomes in Cardiorenal Syndrome Type 1",
+      "therapeuticArea": "Cardiovascular",
+      "condition": "Empagliflozin in Cardiorenal Syndrome Type 1",
+      "phase": "Phase 3",
+      "sponsor": "Chulalongkorn University",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 200,
+      "startDate": "2025-03-01",
+      "primaryCompletionDate": "2026-11-30",
+      "baseRate": 0.45,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 4,
+        "timeline": 4,
+        "competitiveDensity": 4
       },
       "factorNotes": {
         "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
         "trialDesign": "Enrollment target (200) is within the typical range for Phase 3.",
-        "timeline": "Planned duration (~120 months) is unusually long \u2014 longer timelines carry more execution risk.",
-        "competitiveDensity": "1507 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 1507,
-      "adjustedProbability": 0.362
-    },
-    {
-      "nctId": "NCT04389632",
-      "title": "A Study of Sigvotatug Vedotin in Advanced Solid Tumors",
-      "therapeuticArea": "Oncology",
-      "condition": "Carcinoma, Non-Small Cell Lung",
-      "phase": "Phase 1",
-      "sponsor": "Seagen, a wholly owned subsidiary of Pfizer",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 1006,
-      "startDate": "2020-06-08",
-      "primaryCompletionDate": "2027-06-16",
-      "baseRate": 0.409,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 5,
-        "timeline": 2,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (1006) is large for Phase 1 \u2014 typically signals higher confidence investment.",
-        "timeline": "Planned duration (~84 months) is unusually long \u2014 longer timelines carry more execution risk.",
-        "competitiveDensity": "1300 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 1300,
-      "adjustedProbability": 0.416
-    },
-    {
-      "nctId": "NCT06600698",
-      "title": "Safety and Efficacy of AGN-INM176 in Prostate Patients With Rising PSA",
-      "therapeuticArea": "Oncology",
-      "condition": "Prostate Cancer",
-      "phase": "Phase 2",
-      "sponsor": "Milton S. Hershey Medical Center",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 45,
-      "startDate": "2025-05-07",
-      "primaryCompletionDate": "2028-02-28",
-      "baseRate": 0.283,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
-      "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 2,
-        "timeline": 4,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (45) is notably small for Phase 2 \u2014 may limit statistical power.",
-        "timeline": "Planned duration (~33 months) is within a normal range for this phase.",
-        "competitiveDensity": "1218 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 1218,
-      "adjustedProbability": 0.275
-    },
-    {
-      "nctId": "NCT06452706",
-      "title": "The Clinical Trial of TQB2102 for Injection Against Human Epidermal Growth Factor Receptor 2 Negative Breast Cancer",
-      "therapeuticArea": "Oncology",
-      "condition": "Breast Cancer",
-      "phase": "Phase 2",
-      "sponsor": "Chia Tai Tianqing Pharmaceutical Group Nanjing Shunxin Pharmaceutical Co., Ltd.",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 42,
-      "startDate": "2024-11-14",
-      "primaryCompletionDate": "2026-06",
-      "baseRate": 0.283,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 2,
-        "timeline": 4,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (42) is notably small for Phase 2 \u2014 may limit statistical power.",
-        "timeline": "Planned duration (~19 months) is within a normal range for this phase.",
-        "competitiveDensity": "2447 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 2447,
-      "adjustedProbability": 0.283
-    },
-    {
-      "nctId": "NCT07574047",
-      "title": "MELCHRONO: A Prospective Randomized Study Investigating Chrono-immunotherapy for Advanced Melanoma.",
-      "therapeuticArea": "Oncology",
-      "condition": "Melanoma",
-      "phase": "Phase 2",
-      "sponsor": "Swiss Cancer Institute",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 108,
-      "startDate": "2026-10-12",
-      "primaryCompletionDate": "2030-06",
-      "baseRate": 0.283,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
-      "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 4,
-        "timeline": 4,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (108) is within the typical range for Phase 2.",
-        "timeline": "Planned duration (~44 months) is within a normal range for this phase.",
-        "competitiveDensity": "483 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 483,
-      "adjustedProbability": 0.29
-    },
-    {
-      "nctId": "NCT05304585",
-      "title": "Chemotherapy for the Treatment of Patients With Newly Diagnosed Very Low-Risk and Low Risk Fusion Negative Rhabdomyosarcoma",
-      "therapeuticArea": "Oncology",
-      "condition": "Embryonal Rhabdomyosarcoma",
-      "phase": "Phase 3",
-      "sponsor": "Children's Oncology Group",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 205,
-      "startDate": "2022-08-04",
-      "primaryCompletionDate": "2030-06-30",
-      "baseRate": 0.37,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 4,
-        "timeline": 2,
-        "competitiveDensity": 4
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (205) is within the typical range for Phase 3.",
-        "timeline": "Planned duration (~94 months) is unusually long \u2014 longer timelines carry more execution risk.",
-        "competitiveDensity": "Only 23 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
-      },
-      "competitiveTrialCount": 23,
-      "adjustedProbability": 0.385
-    },
-    {
-      "nctId": "NCT06990464",
-      "title": "A Clinical Trial of SIBP-A19 Injection in the Treatment of Advanced Malignant Solid Tumor Patients",
-      "therapeuticArea": "Oncology",
-      "condition": "Advanced Solid Tumors",
-      "phase": "Phase 1",
-      "sponsor": "Shanghai Institute Of Biological Products",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 156,
-      "startDate": "2025-06-11",
-      "primaryCompletionDate": "2028-12-15",
-      "baseRate": 0.409,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
-      "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 5,
-        "timeline": 4,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (156) is large for Phase 1 \u2014 typically signals higher confidence investment.",
-        "timeline": "Planned duration (~42 months) is within a normal range for this phase.",
-        "competitiveDensity": "1336 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 1336,
-      "adjustedProbability": 0.424
-    },
-    {
-      "nctId": "NCT06315309",
-      "title": "Trial of 2 Step ATG for Acute GVHD Prevention Post Myeloablative Allogeneic Stem Cell Transplant",
-      "therapeuticArea": "Oncology",
-      "condition": "GVHD,Acute",
-      "phase": "Phase 2",
-      "sponsor": "University of Alabama at Birmingham",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 29,
-      "startDate": "2025-04-15",
-      "primaryCompletionDate": "2026-12",
-      "baseRate": 0.283,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020; BMT/BIO oncology-specific Phase II/III study",
-      "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 2,
-        "timeline": 4,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (29) is notably small for Phase 2 \u2014 may limit statistical power.",
         "timeline": "Planned duration (~20 months) is within a normal range for this phase.",
-        "competitiveDensity": "3628 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 3628,
-      "adjustedProbability": 0.275
-    },
-    {
-      "nctId": "NCT06759558",
-      "title": "Allopregnanolone (Zuranolone) in Post-stroke Depression",
-      "therapeuticArea": "Cardiovascular",
-      "condition": "Post Stroke Depression",
-      "phase": "Phase 2",
-      "sponsor": "Duke University",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 6,
-      "startDate": "2026-01-30",
-      "primaryCompletionDate": "2027-06-30",
-      "baseRate": 0.24,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
-      "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 2,
-        "timeline": 4,
-        "competitiveDensity": 4
-      },
-      "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (6) is notably small for Phase 2 \u2014 may limit statistical power.",
-        "timeline": "Planned duration (~17 months) is within a normal range for this phase.",
-        "competitiveDensity": "Only 17 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
-      },
-      "competitiveTrialCount": 17,
-      "adjustedProbability": 0.247
-    },
-    {
-      "nctId": "NCT05140148",
-      "title": "Promoting Recovery After STroke With Amantadine",
-      "therapeuticArea": "Cardiovascular",
-      "condition": "Stroke, Ischemic",
-      "phase": "Phase 2",
-      "sponsor": "University of Pennsylvania",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 60,
-      "startDate": "2022-02-01",
-      "primaryCompletionDate": "2027-12-31",
-      "baseRate": 0.24,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
-      "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 4,
-        "timeline": 2,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (60) is within the typical range for Phase 2.",
-        "timeline": "Planned duration (~70 months) is unusually long \u2014 longer timelines carry more execution risk.",
-        "competitiveDensity": "684 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 684,
-      "adjustedProbability": 0.232
-    },
-    {
-      "nctId": "NCT07223593",
-      "title": "Efficacy and Safety of Orforglipron in Participants With Peripheral Artery Disease",
-      "therapeuticArea": "Cardiovascular",
-      "condition": "Peripheral Arterial Disease",
-      "phase": "Phase 3",
-      "sponsor": "Eli Lilly and Company",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 1205,
-      "startDate": "2025-10-31",
-      "primaryCompletionDate": "2028-06",
-      "baseRate": 0.45,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 4,
-        "timeline": 4,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (1205) is within the typical range for Phase 3.",
-        "timeline": "Planned duration (~32 months) is within a normal range for this phase.",
-        "competitiveDensity": "226 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 226,
-      "adjustedProbability": 0.465
-    },
-    {
-      "nctId": "NCT07146048",
-      "title": "A Non-Inferiority Trial of Stopping Penicillin in Early Rheumatic Heart Disease: GOAL-Stop",
-      "therapeuticArea": "Cardiovascular",
-      "condition": "Rheumatic Heart Disease",
-      "phase": "Phase 3",
-      "sponsor": "Children's Hospital Medical Center, Cincinnati",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 922,
-      "startDate": "2026-03-23",
-      "primaryCompletionDate": "2029-02-20",
-      "baseRate": 0.45,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
-      "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 4,
-        "timeline": 4,
-        "competitiveDensity": 4
-      },
-      "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (922) is within the typical range for Phase 3.",
-        "timeline": "Planned duration (~35 months) is within a normal range for this phase.",
-        "competitiveDensity": "Only 18 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
-      },
-      "competitiveTrialCount": 18,
-      "adjustedProbability": 0.473
-    },
-    {
-      "nctId": "NCT07025629",
-      "title": "Dapagliflozin for Cardio-renal Protection After ICU Discharge",
-      "therapeuticArea": "Cardiovascular",
-      "condition": "Heart Failure and Chronic Kidney Disease Post-ICU",
-      "phase": "Phase 3",
-      "sponsor": "Assistance Publique - H\u00f4pitaux de Paris",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 600,
-      "startDate": "2025-12-02",
-      "primaryCompletionDate": "2029-01-15",
-      "baseRate": 0.45,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 4,
-        "timeline": 4,
-        "competitiveDensity": 4
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (600) is within the typical range for Phase 3.",
-        "timeline": "Planned duration (~37 months) is within a normal range for this phase.",
         "competitiveDensity": "Only 1 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
       },
       "competitiveTrialCount": 1,
-      "adjustedProbability": 0.48
+      "adjustedProbability": 0.473
     },
     {
-      "nctId": "NCT06832865",
-      "title": "ELISA in Relapsed/Refractory MM",
+      "nctId": "NCT06174220",
+      "title": "Targeted Therapy With Glycogen Synthase Kinase-3 Inhibition for Arrhythmogenic Cardiomyopathy",
       "therapeuticArea": "Cardiovascular",
-      "condition": "Relapsed Refractory Multiple Myeloma (RRMM)",
+      "condition": "Arrhythmogenic Cardiomyopathy",
       "phase": "Phase 2",
-      "sponsor": "Massachusetts General Hospital",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 30,
-      "startDate": "2025-08-14",
-      "primaryCompletionDate": "2026-12-01",
+      "sponsor": "Hamilton Health Sciences Corporation",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 120,
+      "startDate": "2025-03-21",
+      "primaryCompletionDate": "2027-02-01",
       "baseRate": 0.24,
       "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
       "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 2,
+        "sponsorProfile": 4,
+        "trialDesign": 4,
         "timeline": 4,
         "competitiveDensity": 4
       },
       "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (30) is notably small for Phase 2 \u2014 may limit statistical power.",
-        "timeline": "Planned duration (~16 months) is within a normal range for this phase.",
-        "competitiveDensity": "Only 41 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (120) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~23 months) is within a normal range for this phase.",
+        "competitiveDensity": "Only 31 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
       },
-      "competitiveTrialCount": 41,
+      "competitiveTrialCount": 31,
+      "adjustedProbability": 0.27
+    },
+    {
+      "nctId": "NCT06065046",
+      "title": "Baricitinib for Moderate and Severe Traumatic Intracerebral Hemorrhage/Contusions",
+      "therapeuticArea": "Cardiovascular",
+      "condition": "Traumatic Brain Injury",
+      "phase": "Phase 2",
+      "sponsor": "Tang-Du Hospital",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 100,
+      "startDate": "2023-11-24",
+      "primaryCompletionDate": "2026-06-30",
+      "baseRate": 0.24,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 4,
+        "timeline": 4,
+        "competitiveDensity": 2
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (100) is within the typical range for Phase 2.",
+        "timeline": "Planned duration (~31 months) is within a normal range for this phase.",
+        "competitiveDensity": "375 actively recruiting trials exist for this condition \u2014 a crowded field."
+      },
+      "competitiveTrialCount": 375,
       "adjustedProbability": 0.247
     },
     {
-      "nctId": "NCT07073287",
-      "title": "Efficacy of Cerebello-spinal Direct Current Stimulation (csDCS) on Functional Mobility in Chronic Stroke Patients",
+      "nctId": "NCT06852079",
+      "title": "Safety & Efficacy of Qurs e Fishar in Mild to Moderate Hypertensive Patients in Pakistan",
       "therapeuticArea": "Cardiovascular",
-      "condition": "Stroke Rehabilitation",
+      "condition": "Hypertension",
+      "phase": "Phase 3",
+      "sponsor": "Abdul Bari",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 119,
+      "startDate": "2023-12-23",
+      "primaryCompletionDate": "2025-06-30",
+      "baseRate": 0.45,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
+      "factorScores": {
+        "sponsorProfile": 4,
+        "trialDesign": 2,
+        "timeline": 4,
+        "competitiveDensity": 2
+      },
+      "factorNotes": {
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (119) is notably small for Phase 3 \u2014 may limit statistical power.",
+        "timeline": "Planned duration (~18 months) is within a normal range for this phase.",
+        "competitiveDensity": "1205 actively recruiting trials exist for this condition \u2014 a crowded field."
+      },
+      "competitiveTrialCount": 1205,
+      "adjustedProbability": 0.45
+    },
+    {
+      "nctId": "NCT07873463",
+      "title": "Flutemetamol F 18 Injection Formulation Comparison",
+      "therapeuticArea": "Neurology",
+      "condition": "Cognitive Dysfunction",
       "phase": "Phase 2",
-      "sponsor": "Universidade Federal de Pernambuco",
+      "sponsor": "GE Healthcare",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 20,
+      "startDate": "2026-09-30",
+      "primaryCompletionDate": "2027-02-25",
+      "baseRate": 0.348,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
+      "factorScores": {
+        "sponsorProfile": 4,
+        "trialDesign": 2,
+        "timeline": 4,
+        "competitiveDensity": 2
+      },
+      "factorNotes": {
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (20) is notably small for Phase 2 \u2014 may limit statistical power.",
+        "timeline": "Planned duration (~5 months) is within a normal range for this phase.",
+        "competitiveDensity": "847 actively recruiting trials exist for this condition \u2014 a crowded field."
+      },
+      "competitiveTrialCount": 847,
+      "adjustedProbability": 0.348
+    },
+    {
+      "nctId": "NCT07332260",
+      "title": "Alzheimer's Disease and Faecal Microbiota Transplantation -a Pilot Study",
+      "therapeuticArea": "Neurology",
+      "condition": "Alzheimer s Disease",
+      "phase": "Phase 1",
+      "sponsor": "University Hospital of North Norway",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 10,
+      "startDate": "2026-05",
+      "primaryCompletionDate": "2026-10",
+      "baseRate": 0.52,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 4,
+        "timeline": 4,
+        "competitiveDensity": 3
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (10) is within the typical range for Phase 1.",
+        "timeline": "Planned duration (~5 months) is within a normal range for this phase.",
+        "competitiveDensity": "66 actively recruiting trials exist for this condition \u2014 moderately competitive."
+      },
+      "competitiveTrialCount": 66,
+      "adjustedProbability": 0.535
+    },
+    {
+      "nctId": "NCT07512362",
+      "title": "Human Mesenchymal Stem Cells & Monoclonal Antibodies in the Treatment for Mild Cognitive Impairment or Early Alzheimer's Disease.",
+      "therapeuticArea": "Neurology",
+      "condition": "Mild Cognitive Impairment",
+      "phase": "Phase 2",
+      "sponsor": "Bernard (Barry) Baumel",
+      "sponsorTier": "Industry (biotech/pharma)",
+      "enrollment": 10,
+      "startDate": "2026-05-15",
+      "primaryCompletionDate": "2028-06-15",
+      "baseRate": 0.348,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
+      "factorScores": {
+        "sponsorProfile": 4,
+        "trialDesign": 2,
+        "timeline": 4,
+        "competitiveDensity": 2
+      },
+      "factorNotes": {
+        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (10) is notably small for Phase 2 \u2014 may limit statistical power.",
+        "timeline": "Planned duration (~25 months) is within a normal range for this phase.",
+        "competitiveDensity": "355 actively recruiting trials exist for this condition \u2014 a crowded field."
+      },
+      "competitiveTrialCount": 355,
+      "adjustedProbability": 0.348
+    },
+    {
+      "nctId": "NCT07228078",
+      "title": "Open-Label Extension Protocol to SNK01-AD01 Study",
+      "therapeuticArea": "Neurology",
+      "condition": "Alzheimer Disease",
+      "phase": "Phase 2",
+      "sponsor": "NKGen Biotech, Inc.",
       "sponsorTier": "Industry (biotech/pharma)",
       "enrollment": 30,
-      "startDate": "2024-05-01",
-      "primaryCompletionDate": "2026-01-01",
-      "baseRate": 0.24,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
+      "startDate": "2025-06-30",
+      "primaryCompletionDate": "2028-04",
+      "baseRate": 0.348,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
       "factorScores": {
         "sponsorProfile": 4,
         "trialDesign": 2,
@@ -655,81 +851,53 @@
       "factorNotes": {
         "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
         "trialDesign": "Enrollment target (30) is notably small for Phase 2 \u2014 may limit statistical power.",
-        "timeline": "Planned duration (~20 months) is within a normal range for this phase.",
-        "competitiveDensity": "358 actively recruiting trials exist for this condition \u2014 a crowded field."
+        "timeline": "Planned duration (~34 months) is within a normal range for this phase.",
+        "competitiveDensity": "642 actively recruiting trials exist for this condition \u2014 a crowded field."
       },
-      "competitiveTrialCount": 358,
-      "adjustedProbability": 0.24
+      "competitiveTrialCount": 642,
+      "adjustedProbability": 0.348
     },
     {
-      "nctId": "NCT07473700",
-      "title": "Study of TX000045 in Participants With Pulmonary Hypertension Due to Interstitial Lung Disease",
-      "therapeuticArea": "Cardiovascular",
-      "condition": "Hypertension, Pulmonary",
+      "nctId": "NCT06582706",
+      "title": "Nicotinic Acid for the Treatment of Alzheimer's Disease",
+      "therapeuticArea": "Neurology",
+      "condition": "Alzheimer Disease",
       "phase": "Phase 2",
-      "sponsor": "Tectonic Operating Company, Inc.",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 25,
-      "startDate": "2026-10-30",
-      "primaryCompletionDate": "2027-11-21",
-      "baseRate": 0.24,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
+      "sponsor": "Indiana University",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 30,
+      "startDate": "2024-12-19",
+      "primaryCompletionDate": "2026-12",
+      "baseRate": 0.348,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
       "factorScores": {
-        "sponsorProfile": 4,
+        "sponsorProfile": 3,
         "trialDesign": 2,
         "timeline": 4,
         "competitiveDensity": 2
       },
       "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (25) is notably small for Phase 2 \u2014 may limit statistical power.",
-        "timeline": "Planned duration (~13 months) is within a normal range for this phase.",
-        "competitiveDensity": "266 actively recruiting trials exist for this condition \u2014 a crowded field."
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
+        "trialDesign": "Enrollment target (30) is notably small for Phase 2 \u2014 may limit statistical power.",
+        "timeline": "Planned duration (~24 months) is within a normal range for this phase.",
+        "competitiveDensity": "642 actively recruiting trials exist for this condition \u2014 a crowded field."
       },
-      "competitiveTrialCount": 266,
-      "adjustedProbability": 0.24
+      "competitiveTrialCount": 642,
+      "adjustedProbability": 0.34
     },
     {
-      "nctId": "NCT06700395",
-      "title": "A Clinical Study of TQB2029 for Injection in Subjects With Multiple Myeloma",
-      "therapeuticArea": "Cardiovascular",
-      "condition": "Multiple Myeloma",
-      "phase": "Phase 1",
-      "sponsor": "Chia Tai Tianqing Pharmaceutical Group Nanjing Shunxin Pharmaceutical Co., Ltd.",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 136,
-      "startDate": "2024-11-28",
-      "primaryCompletionDate": "2026-03",
-      "baseRate": 0.52,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 5,
-        "timeline": 4,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (136) is large for Phase 1 \u2014 typically signals higher confidence investment.",
-        "timeline": "Planned duration (~16 months) is within a normal range for this phase.",
-        "competitiveDensity": "580 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 580,
-      "adjustedProbability": 0.542
-    },
-    {
-      "nctId": "NCT07249905",
-      "title": "Dose Escalation and Dose Expansion Study of MDX2003 in Patients With Different Types of Lymphoma",
-      "therapeuticArea": "Cardiovascular",
-      "condition": "Lymphoma",
+      "nctId": "NCT07252440",
+      "title": "A Study to Evaluate the Efficacy and Safety of TTYP01 Tablets in Early Symptomatic Alzheimer's Disease",
+      "therapeuticArea": "Neurology",
+      "condition": "AD",
       "phase": "Phase 2",
-      "sponsor": "ModeX Therapeutics, An OPKO Health Company",
+      "sponsor": "Shanghai Auzone Biological Technology Co., Ltd.",
       "sponsorTier": "Industry (biotech/pharma)",
       "enrollment": 180,
-      "startDate": "2026-04-13",
-      "primaryCompletionDate": "2028-01",
-      "baseRate": 0.24,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 (Phase 1 avg); BMT/BIO cardiovascular-specific study",
+      "startDate": "2025-12-19",
+      "primaryCompletionDate": "2028-10-23",
+      "baseRate": 0.348,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
       "factorScores": {
         "sponsorProfile": 4,
         "trialDesign": 4,
@@ -739,235 +907,67 @@
       "factorNotes": {
         "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
         "trialDesign": "Enrollment target (180) is within the typical range for Phase 2.",
-        "timeline": "Planned duration (~21 months) is within a normal range for this phase.",
-        "competitiveDensity": "1702 actively recruiting trials exist for this condition \u2014 a crowded field."
+        "timeline": "Planned duration (~34 months) is within a normal range for this phase.",
+        "competitiveDensity": "201 actively recruiting trials exist for this condition \u2014 a crowded field."
       },
-      "competitiveTrialCount": 1702,
-      "adjustedProbability": 0.255
+      "competitiveTrialCount": 201,
+      "adjustedProbability": 0.363
     },
     {
-      "nctId": "NCT06514001",
-      "title": "A Study of AMDX-2011P in Participants With Alzheimer's Disease",
+      "nctId": "NCT07279740",
+      "title": "Combined Brain Stimulation and Methylphenidate Treatment for Apathy in Dementia",
       "therapeuticArea": "Neurology",
-      "condition": "Alzheimer Disease",
-      "phase": "Phase 2",
-      "sponsor": "Amydis Inc.",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 25,
-      "startDate": "2025-03-07",
-      "primaryCompletionDate": "2027-07",
-      "baseRate": 0.348,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 2,
-        "timeline": 4,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (25) is notably small for Phase 2 \u2014 may limit statistical power.",
-        "timeline": "Planned duration (~28 months) is within a normal range for this phase.",
-        "competitiveDensity": "641 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 641,
-      "adjustedProbability": 0.348
-    },
-    {
-      "nctId": "NCT07477431",
-      "title": "Levetiracetam for Persons at Risk for Alzheimer's Disease",
-      "therapeuticArea": "Neurology",
-      "condition": "Hippocampal Hyperactivation",
+      "condition": "Alzheimer s Disease",
       "phase": "Phase 2",
       "sponsor": "Sunnybrook Health Sciences Centre",
       "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 40,
-      "startDate": "2025-10-23",
-      "primaryCompletionDate": "2027-12",
+      "enrollment": 12,
+      "startDate": "2026-01",
+      "primaryCompletionDate": "2027-10-01",
       "baseRate": 0.348,
       "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
       "factorScores": {
         "sponsorProfile": 4,
         "trialDesign": 2,
         "timeline": 4,
-        "competitiveDensity": 4
+        "competitiveDensity": 3
       },
       "factorNotes": {
         "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
+        "trialDesign": "Enrollment target (12) is notably small for Phase 2 \u2014 may limit statistical power.",
+        "timeline": "Planned duration (~21 months) is within a normal range for this phase.",
+        "competitiveDensity": "66 actively recruiting trials exist for this condition \u2014 moderately competitive."
+      },
+      "competitiveTrialCount": 66,
+      "adjustedProbability": 0.355
+    },
+    {
+      "nctId": "NCT07236190",
+      "title": "Biomarker-based Trial of NPC-1 for Alzheimer's Pathology",
+      "therapeuticArea": "Neurology",
+      "condition": "Alzheimer Disease",
+      "phase": "Phase 2",
+      "sponsor": "Massachusetts General Hospital",
+      "sponsorTier": "Academic/Institutional",
+      "enrollment": 40,
+      "startDate": "2026-04-01",
+      "primaryCompletionDate": "2027-06",
+      "baseRate": 0.348,
+      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
+      "factorScores": {
+        "sponsorProfile": 3,
+        "trialDesign": 2,
+        "timeline": 4,
+        "competitiveDensity": 2
+      },
+      "factorNotes": {
+        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
         "trialDesign": "Enrollment target (40) is notably small for Phase 2 \u2014 may limit statistical power.",
-        "timeline": "Planned duration (~26 months) is within a normal range for this phase.",
-        "competitiveDensity": "Only 1 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
+        "timeline": "Planned duration (~14 months) is within a normal range for this phase.",
+        "competitiveDensity": "642 actively recruiting trials exist for this condition \u2014 a crowded field."
       },
-      "competitiveTrialCount": 1,
-      "adjustedProbability": 0.363
-    },
-    {
-      "nctId": "NCT06651567",
-      "title": "A Study to Assess the Efficacy and Safety of ITI-1284 in the Treatment of Agitation Associated With Alzheimer's Dementia",
-      "therapeuticArea": "Neurology",
-      "condition": "Agitation Associated With Alzheimer's Dementia",
-      "phase": "Phase 2",
-      "sponsor": "Intra-Cellular Therapies, Inc.",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 320,
-      "startDate": "2024-10-22",
-      "primaryCompletionDate": "2027-12-28",
-      "baseRate": 0.348,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 4,
-        "timeline": 4,
-        "competitiveDensity": 4
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (320) is within the typical range for Phase 2.",
-        "timeline": "Planned duration (~38 months) is within a normal range for this phase.",
-        "competitiveDensity": "Only 7 actively recruiting trials exist for this condition \u2014 relatively uncrowded."
-      },
-      "competitiveTrialCount": 7,
-      "adjustedProbability": 0.378
-    },
-    {
-      "nctId": "NCT07142954",
-      "title": "Epidemiology and Biomarker Study in Alzheimer's Disease",
-      "therapeuticArea": "Neurology",
-      "condition": "Alzheimer Disease",
-      "phase": "Phase 3",
-      "sponsor": "Eli Lilly and Company",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 3400,
-      "startDate": "2025-08-25",
-      "primaryCompletionDate": "2033-07",
-      "baseRate": 0.54,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 4,
-        "timeline": 2,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (3400) is within the typical range for Phase 3.",
-        "timeline": "Planned duration (~95 months) is unusually long \u2014 longer timelines carry more execution risk.",
-        "competitiveDensity": "641 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 641,
-      "adjustedProbability": 0.54
-    },
-    {
-      "nctId": "NCT06191198",
-      "title": "Communication Bridge 3 Study",
-      "therapeuticArea": "Neurology",
-      "condition": "Primary Progressive Aphasia",
-      "phase": "Phase 2",
-      "sponsor": "University of Chicago",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 200,
-      "startDate": "2024-08-23",
-      "primaryCompletionDate": "2028-07-15",
-      "baseRate": 0.348,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
-      "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 4,
-        "timeline": 4,
-        "competitiveDensity": 3
-      },
-      "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (200) is within the typical range for Phase 2.",
-        "timeline": "Planned duration (~47 months) is within a normal range for this phase.",
-        "competitiveDensity": "86 actively recruiting trials exist for this condition \u2014 moderately competitive."
-      },
-      "competitiveTrialCount": 86,
-      "adjustedProbability": 0.363
-    },
-    {
-      "nctId": "NCT07213349",
-      "title": "Daridorexant for Alzheimer Disease Prevention",
-      "therapeuticArea": "Neurology",
-      "condition": "Alzheimer Disease (AD)",
-      "phase": "Phase 2",
-      "sponsor": "Douglas Mental Health University Institute",
-      "sponsorTier": "Academic/Institutional",
-      "enrollment": 240,
-      "startDate": "2025-10-14",
-      "primaryCompletionDate": "2028-12",
-      "baseRate": 0.348,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
-      "factorScores": {
-        "sponsorProfile": 3,
-        "trialDesign": 4,
-        "timeline": 4,
-        "competitiveDensity": 3
-      },
-      "factorNotes": {
-        "sponsorProfile": "Academic or hospital-sponsored \u2014 often well-designed but slower to scale multi-site enrollment.",
-        "trialDesign": "Enrollment target (240) is within the typical range for Phase 2.",
-        "timeline": "Planned duration (~38 months) is within a normal range for this phase.",
-        "competitiveDensity": "135 actively recruiting trials exist for this condition \u2014 moderately competitive."
-      },
-      "competitiveTrialCount": 135,
-      "adjustedProbability": 0.363
-    },
-    {
-      "nctId": "NCT06619613",
-      "title": "A Study of CM383 in Patients With Alzheimer's Disease Related Mild Cognitive Impairment and Mild Alzheimer's Disease",
-      "therapeuticArea": "Neurology",
-      "condition": "Alzheimer Disease",
-      "phase": "Phase 1",
-      "sponsor": "Keymed Biosciences Co.Ltd",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 48,
-      "startDate": "2024-11-08",
-      "primaryCompletionDate": "2026-12-30",
-      "baseRate": 0.52,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 4,
-        "timeline": 4,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (48) is within the typical range for Phase 1.",
-        "timeline": "Planned duration (~25 months) is within a normal range for this phase.",
-        "competitiveDensity": "641 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 641,
-      "adjustedProbability": 0.535
-    },
-    {
-      "nctId": "NCT06534723",
-      "title": "Phase 3 Clinical Trial of Wujia Yizhi Granules in the Treatment of Mild-to-moderate Alzheimer's Dementia (Syndrome of Deficiency of Spleen and Kidney)",
-      "therapeuticArea": "Neurology",
-      "condition": "Alzheimer's Dementia",
-      "phase": "Phase 3",
-      "sponsor": "Sichuan Jishengtang Pharmaceutical Co., Ltd.",
-      "sponsorTier": "Industry (biotech/pharma)",
-      "enrollment": 570,
-      "startDate": "2024-08-20",
-      "primaryCompletionDate": "2026-08-31",
-      "baseRate": 0.54,
-      "baseRateSource": "BIO/Informa/QLS 2011-2020 average; BMT/BIO non-oncology general rates (neurology-specific rate not separately cited)",
-      "factorScores": {
-        "sponsorProfile": 4,
-        "trialDesign": 4,
-        "timeline": 4,
-        "competitiveDensity": 2
-      },
-      "factorNotes": {
-        "sponsorProfile": "Industry-sponsored \u2014 typically better-resourced for multi-site execution; track record varies by company, not separately verified here.",
-        "trialDesign": "Enrollment target (570) is within the typical range for Phase 3.",
-        "timeline": "Planned duration (~24 months) is within a normal range for this phase.",
-        "competitiveDensity": "621 actively recruiting trials exist for this condition \u2014 a crowded field."
-      },
-      "competitiveTrialCount": 621,
-      "adjustedProbability": 0.555
+      "competitiveTrialCount": 642,
+      "adjustedProbability": 0.34
     }
   ]
 }

@@ -3,21 +3,132 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT06514001",
-          "briefTitle": "A Study of AMDX-2011P in Participants With Alzheimer's Disease"
+          "nctId": "NCT07873463",
+          "briefTitle": "Flutemetamol F 18 Injection Formulation Comparison"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2025-03-07"
+            "date": "2026-09-30"
           },
           "primaryCompletionDateStruct": {
-            "date": "2027-07"
+            "date": "2027-02-25"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Amydis Inc."
+            "name": "GE Healthcare"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cognitive Dysfunction"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 20
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07332260",
+          "briefTitle": "Alzheimer's Disease and Faecal Microbiota Transplantation -a Pilot Study"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-05"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2026-10"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "University Hospital of North Norway"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alzheimer s Disease",
+            "Faecal Microbiota Transplantation (FMT)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 10
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07512362",
+          "briefTitle": "Human Mesenchymal Stem Cells & Monoclonal Antibodies in the Treatment for Mild Cognitive Impairment or Early Alzheimer's Disease."
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-05-15"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-06-15"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Bernard (Barry) Baumel"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Mild Cognitive Impairment",
+            "Early Alzheimer's Disease",
+            "AD-MCI"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 10
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07228078",
+          "briefTitle": "Open-Label Extension Protocol to SNK01-AD01 Study"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-06-30"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-04"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "NKGen Biotech, Inc."
           }
         },
         "conditionsModule": {
@@ -31,7 +142,7 @@
             "PHASE2"
           ],
           "enrollmentInfo": {
-            "count": 25
+            "count": 30
           }
         }
       }
@@ -39,16 +150,90 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT07477431",
-          "briefTitle": "Levetiracetam for Persons at Risk for Alzheimer's Disease"
+          "nctId": "NCT06582706",
+          "briefTitle": "Nicotinic Acid for the Treatment of Alzheimer's Disease"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2025-10-23"
+            "date": "2024-12-19"
           },
           "primaryCompletionDateStruct": {
-            "date": "2027-12"
+            "date": "2026-12"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Indiana University"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alzheimer Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 30
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07252440",
+          "briefTitle": "A Study to Evaluate the Efficacy and Safety of TTYP01 Tablets in Early Symptomatic Alzheimer's Disease"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-12-19"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-10-23"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Shanghai Auzone Biological Technology Co., Ltd."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "AD",
+            "Early Alzheimer's Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 180
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07279740",
+          "briefTitle": "Combined Brain Stimulation and Methylphenidate Treatment for Apathy in Dementia"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-10-01"
           }
         },
         "sponsorCollaboratorsModule": {
@@ -58,8 +243,50 @@
         },
         "conditionsModule": {
           "conditions": [
-            "Hippocampal Hyperactivation",
-            "Prodromal Alzheimer Disease"
+            "Alzheimer s Disease",
+            "Alzheimer Dementia (AD)",
+            "Alzheimer Dementia",
+            "Alzheimer Disease",
+            "Apathy",
+            "Apathy in Dementia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07236190",
+          "briefTitle": "Biomarker-based Trial of NPC-1 for Alzheimer's Pathology"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-04-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-06"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Massachusetts General Hospital"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment (MCI)",
+            "Subjective Cognitive Decline (SCD)"
           ]
         },
         "designModule": {
@@ -72,223 +299,7 @@
           }
         }
       }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06651567",
-          "briefTitle": "A Study to Assess the Efficacy and Safety of ITI-1284 in the Treatment of Agitation Associated With Alzheimer's Dementia"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2024-10-22"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2027-12-28"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Intra-Cellular Therapies, Inc."
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Agitation Associated With Alzheimer's Dementia"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 320
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07142954",
-          "briefTitle": "Epidemiology and Biomarker Study in Alzheimer's Disease"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2025-08-25"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2033-07"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Eli Lilly and Company"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Alzheimer Disease"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE3"
-          ],
-          "enrollmentInfo": {
-            "count": 3400
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06191198",
-          "briefTitle": "Communication Bridge 3 Study"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2024-08-23"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2028-07-15"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "University of Chicago"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Primary Progressive Aphasia"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 200
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07213349",
-          "briefTitle": "Daridorexant for Alzheimer Disease Prevention"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2025-10-14"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2028-12"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Douglas Mental Health University Institute"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Alzheimer Disease (AD)"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 240
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06619613",
-          "briefTitle": "A Study of CM383 in Patients With Alzheimer's Disease Related Mild Cognitive Impairment and Mild Alzheimer's Disease"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2024-11-08"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2026-12-30"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Keymed Biosciences Co.Ltd"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Alzheimer Disease"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE1"
-          ],
-          "enrollmentInfo": {
-            "count": 48
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06534723",
-          "briefTitle": "Phase 3 Clinical Trial of Wujia Yizhi Granules in the Treatment of Mild-to-moderate Alzheimer's Dementia (Syndrome of Deficiency of Spleen and Kidney)"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2024-08-20"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2026-08-31"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Sichuan Jishengtang Pharmaceutical Co., Ltd."
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Alzheimer's Dementia"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE3"
-          ],
-          "enrollmentInfo": {
-            "count": 570
-          }
-        }
-      }
     }
   ],
-  "nextPageToken": "ZVNj7o2Elu8o3lpyBYqp6rLumpOQJJxtbfOk3fUW"
+  "nextPageToken": "ZVNj7o2Elu8o3lpyVoqu677umpOQJJxtZPWm1PcW"
 }
