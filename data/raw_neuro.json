@@ -3,173 +3,27 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT07873463",
-          "briefTitle": "Flutemetamol F 18 Injection Formulation Comparison"
+          "nctId": "NCT02649985",
+          "briefTitle": "PET Brain Imaging in Multiple Sclerosis, Alzheimer's Disease, and Other Neurological and Neuropsychiatric Diseases"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2026-09-30"
+            "date": "2016-05-02"
           },
           "primaryCompletionDateStruct": {
-            "date": "2027-02-25"
+            "date": "2027-12-31"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "GE Healthcare"
+            "name": "Brigham and Women's Hospital"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Cognitive Dysfunction"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 20
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07332260",
-          "briefTitle": "Alzheimer's Disease and Faecal Microbiota Transplantation -a Pilot Study"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2026-05"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2026-10"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "University Hospital of North Norway"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Alzheimer s Disease",
-            "Faecal Microbiota Transplantation (FMT)"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE1"
-          ],
-          "enrollmentInfo": {
-            "count": 10
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07512362",
-          "briefTitle": "Human Mesenchymal Stem Cells & Monoclonal Antibodies in the Treatment for Mild Cognitive Impairment or Early Alzheimer's Disease."
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2026-05-15"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2028-06-15"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Bernard (Barry) Baumel"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Mild Cognitive Impairment",
-            "Early Alzheimer's Disease",
-            "AD-MCI"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 10
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07228078",
-          "briefTitle": "Open-Label Extension Protocol to SNK01-AD01 Study"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2025-06-30"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2028-04"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "NKGen Biotech, Inc."
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Alzheimer Disease"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 30
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06582706",
-          "briefTitle": "Nicotinic Acid for the Treatment of Alzheimer's Disease"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2024-12-19"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2026-12"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Indiana University"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Alzheimer Disease"
+            "Multiple Sclerosis",
+            "Alzheimer's Disease"
           ]
         },
         "designModule": {
@@ -179,7 +33,7 @@
             "PHASE2"
           ],
           "enrollmentInfo": {
-            "count": 30
+            "count": 250
           }
         }
       }
@@ -187,27 +41,27 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT07252440",
-          "briefTitle": "A Study to Evaluate the Efficacy and Safety of TTYP01 Tablets in Early Symptomatic Alzheimer's Disease"
+          "nctId": "NCT06467539",
+          "briefTitle": "Novel Augmentation of DAOIB and Antioxidant for Early Dementia"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2025-12-19"
+            "date": "2024-06-19"
           },
           "primaryCompletionDateStruct": {
-            "date": "2028-10-23"
+            "date": "2027-05"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Shanghai Auzone Biological Technology Co., Ltd."
+            "name": "Chang Gung Memorial Hospital"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "AD",
-            "Early Alzheimer's Disease"
+            "Alzheimer Disease",
+            "Mild Cognitive Impairment"
           ]
         },
         "designModule": {
@@ -216,7 +70,7 @@
             "PHASE2"
           ],
           "enrollmentInfo": {
-            "count": 180
+            "count": 80
           }
         }
       }
@@ -224,82 +78,227 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT07279740",
-          "briefTitle": "Combined Brain Stimulation and Methylphenidate Treatment for Apathy in Dementia"
+          "nctId": "NCT07230652",
+          "briefTitle": "A Phase 1 MAD Study to Evaluate the Safety and Tolerability of LY03020"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2026-01"
+            "date": "2025-08-20"
           },
           "primaryCompletionDateStruct": {
-            "date": "2027-10-01"
+            "date": "2025-12-31"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Sunnybrook Health Sciences Centre"
+            "name": "Luye Pharma Group Ltd."
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Alzheimer s Disease",
-            "Alzheimer Dementia (AD)",
-            "Alzheimer Dementia",
-            "Alzheimer Disease",
-            "Apathy",
-            "Apathy in Dementia"
+            "Schizophrenia",
+            "Alzheimer's Disease Psychosis"
           ]
         },
         "designModule": {
           "studyType": "INTERVENTIONAL",
           "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 12
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07236190",
-          "briefTitle": "Biomarker-based Trial of NPC-1 for Alzheimer's Pathology"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2026-04-01"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2027-06"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Massachusetts General Hospital"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Alzheimer Disease",
-            "Mild Cognitive Impairment (MCI)",
-            "Subjective Cognitive Decline (SCD)"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
+            "PHASE1"
           ],
           "enrollmentInfo": {
             "count": 40
           }
         }
       }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07284472",
+          "briefTitle": "Safety and Efficacy of EXV-802 and EXV-801 in the Treatment of Agitation in Alzheimer's Disease Dementia"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-02-02"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2029-01"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Exciva GmbH"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Agitation Associated With Alzheimer's Disease Dementia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 300
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07787169",
+          "briefTitle": "A Master Protocol Studying Multiple Amyloid-Targeting Therapies in Healthy Participants and Participants With Alzheimer's Disease"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-09-09"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-07"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Eli Lilly and Company"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alzheimer Disease",
+            "Amyloid",
+            "Plaque, Amyloid",
+            "Healthy Volunteers"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 179
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06189963",
+          "briefTitle": "Clinical Study of SNK01 in Participants With Moderate Alzheimer's Disease"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-11-21"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-03"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "NKGen Biotech, Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Moderate Alzheimer Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 36
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07758595",
+          "briefTitle": "A Study to Evaluate the Safety, Pharmacokinetics, and Pharmacodynamics of DNL921 in Healthy Participants and Participants With Alzheimer's Disease"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-08-07"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2030-04"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Denali Therapeutics Inc."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alzheimer's Disease",
+            "Healthy Participants"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 178
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07386730",
+          "briefTitle": "A Study of Psychedelics in Healthy Older Adults With Low Well-being"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-06-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2030-02"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Jennifer Mitchell"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Anhedonia in Healthy Volunteers",
+            "Older Adults (50-90 Years)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        }
+      }
     }
   ],
-  "nextPageToken": "ZVNj7o2Elu8o3lpyVoqu677umpOQJJxtZPWm1PcW"
+  "nextPageToken": "ZVNj7o2Elu8o3lpySIqj5abumpOQJJxsYPCl2fQW"
 }

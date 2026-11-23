@@ -3,288 +3,39 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT06095765",
-          "briefTitle": "Colchicine in Belgium in Patients With Coronary Artery Disease After Percutaneous Coronary Intervention"
+          "nctId": "NCT05602363",
+          "briefTitle": "AS-1763 in Patients With Previously Treated CLL/SLL or Non-Hodgkin Lymphoma"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2024-01-29"
+            "date": "2023-08-01"
           },
           "primaryCompletionDateStruct": {
-            "date": "2027-11-01"
+            "date": "2027-09"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "AZ Sint-Jan AV"
+            "name": "Carna Biosciences, Inc."
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Coronary Artery Disease"
+            "B-cell Malignancy",
+            "Chronic Lymphocytic Leukemia",
+            "Small Lymphocytic Lymphoma",
+            "Waldenstrom Macroglobulinemia",
+            "Mantle Cell Lymphoma",
+            "Marginal Zone Lymphoma",
+            "Follicular Lymphoma",
+            "Non-Hodgkin Lymphoma"
           ]
         },
         "designModule": {
           "studyType": "INTERVENTIONAL",
           "phases": [
-            "PHASE3"
-          ],
-          "enrollmentInfo": {
-            "count": 2770
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT05335928",
-          "briefTitle": "Abatacept in Immune Checkpoint Inhibitor Myocarditis"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2022-07-02"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2029-04-09"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Massachusetts General Hospital"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Myocarditis Acute",
-            "Cancer"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE3"
-          ],
-          "enrollmentInfo": {
-            "count": 390
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT05836987",
-          "briefTitle": "The Rhythm Evaluation for AntiCoagulaTion With Continuous Monitoring of Atrial Fibrillation"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2023-07-13"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2029-07-31"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Johns Hopkins University"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Atrial Fibrillation"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE3"
-          ],
-          "enrollmentInfo": {
-            "count": 5350
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT04507178",
-          "briefTitle": "Improving Outcome in Subarachnoid Hemorrhage wIth Nadroparine"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2022-02-02"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2026-08-01"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA)"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Aneurysmal Subarachnoid Hemorrhage",
-            "Delayed Cerebral Ischemia"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 100
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT05292209",
-          "briefTitle": "RiLuzole to Reduce Atrial FIb Study Using Holter Monitoring"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2022-06-15"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2024-10-30"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "University of Utah"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Atrial Fibrillation Paroxysmal"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 78
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06059664",
-          "briefTitle": "The EFfect of FinErenone in Kidney TransplantiOn Recipients: The EFFEKTOR Study"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2024-04-23"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2027-03-31"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "University of North Carolina, Chapel Hill"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Kidney Transplant; Complications"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 100
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06030843",
-          "briefTitle": "The Treatment Effects of Empagliflozin on Renal Outcomes in Cardiorenal Syndrome Type 1"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2025-03-01"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2026-11-30"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Chulalongkorn University"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Empagliflozin in Cardiorenal Syndrome Type 1"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2",
-            "PHASE3"
-          ],
-          "enrollmentInfo": {
-            "count": 200
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06174220",
-          "briefTitle": "Targeted Therapy With Glycogen Synthase Kinase-3 Inhibition for Arrhythmogenic Cardiomyopathy"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2025-03-21"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2027-02-01"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Hamilton Health Sciences Corporation"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Arrhythmogenic Cardiomyopathy",
-            "Arrhythmogenic Right Ventricular Cardiomyopathy"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
+            "PHASE1"
           ],
           "enrollmentInfo": {
             "count": 120
@@ -295,35 +46,36 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT06065046",
-          "briefTitle": "Baricitinib for Moderate and Severe Traumatic Intracerebral Hemorrhage/Contusions"
+          "nctId": "NCT07001800",
+          "briefTitle": "Ataciguat for Slowing the Progression of Moderate Calcific Aortic Valve Stenosis: A Randomized, Placebo Controlled Study"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2023-11-24"
+            "date": "2025-06-27"
           },
           "primaryCompletionDateStruct": {
-            "date": "2026-06-30"
+            "date": "2028-08-31"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Tang-Du Hospital"
+            "name": "Kardigan, Inc."
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Traumatic Brain Injury"
+            "Moderate Aortic Valve Stenosis"
           ]
         },
         "designModule": {
           "studyType": "INTERVENTIONAL",
           "phases": [
-            "PHASE2"
+            "PHASE2",
+            "PHASE3"
           ],
           "enrollmentInfo": {
-            "count": 100
+            "count": 1276
           }
         }
       }
@@ -331,26 +83,26 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT06852079",
-          "briefTitle": "Safety & Efficacy of Qurs e Fishar in Mild to Moderate Hypertensive Patients in Pakistan"
+          "nctId": "NCT07555938",
+          "briefTitle": "Cevostamab in Combination With Pomalidomide and Dexamethasone Versus Standard of Care in Participants With Previously Treated Multiple Myeloma"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2023-12-23"
+            "date": "2026-06-23"
           },
           "primaryCompletionDateStruct": {
-            "date": "2025-06-30"
+            "date": "2028-11-30"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Abdul Bari"
+            "name": "Hoffmann-La Roche"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Hypertension"
+            "Multiple Myeloma"
           ]
         },
         "designModule": {
@@ -359,11 +111,267 @@
             "PHASE3"
           ],
           "enrollmentInfo": {
-            "count": 119
+            "count": 380
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07009899",
+          "briefTitle": "BCMA Bispecific Antibody Therapy for Post-BCMA CAR T-Cell Therapy Relapse (RECLAIM)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-08-31"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-02-01"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Medical College of Wisconsin"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Multiple Myeloma"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 34
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07896941",
+          "briefTitle": "Safety and Efficacy of CG-BM1 in Ischemic Stroke"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2024-09-30"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-12-30"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "GuangZhou Cellgenes Biotechnology Co., Ltd."
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Ischemic Stroke or High-risk TIA (ABCD\u00b2 \u2265 4)"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 87
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07026994",
+          "briefTitle": "Colchicine for the Prevention of Recurrence in Cerebral Amyloid Angiopathy RElated IntraCerebral Hemorrhage"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-06-18"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-12"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Huashan Hospital"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Cerebral Amyloid Angiopathy",
+            "Intracerebral Hemorrhage Lobar"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 80
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07688551",
+          "briefTitle": "Superiority Trial of Aphasia-focused Rehabilitation With tDCS Stimulation"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-07-14"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2030-03"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "University of South Carolina"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Aphasia",
+            "Broca's Aphasia"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 130
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04240054",
+          "briefTitle": "Bortezomib, Isatuximab, Cyclophosphamide and Dexamethasone Induction in Transplant-Eligible Multiple Myeloma Patients With Renal Insufficiency"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2021-11-02"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2029-12-01"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Medical College of Wisconsin"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Multiple Myeloma"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 41
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07375966",
+          "briefTitle": "Repeated Intravenous Thrombolysis for Ischemic Stroke With Medium to Large Vessel Occlusion Presenting Within 4.5 Hours of Onset With Tenecteplase (RITIS-TNK2)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-03-25"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-12-30"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "General Hospital of Shenyang Military Region"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Ischemic Stroke"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 198
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07509645",
+          "briefTitle": "Efficacy and Safety of Interleukin-6 Receptor Inhibitor Combined With Endovascular Treatment in Patients With Acute Posterior Circulation Large Vessel Occlusion Stroke"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-04-22"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-04-20"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Capital Medical University"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Ischemic Stroke"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 348
           }
         }
       }
     }
   ],
-  "nextPageToken": "ZVNj7o2Elu8o3lpyVoqu677umpOQJJxtZvGn3fg"
+  "nextPageToken": "ZVNj7o2Elu8o3lpySIqj5abumpOQJJxtZvGm1fg"
 }
