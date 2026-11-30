@@ -3,37 +3,38 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT02649985",
-          "briefTitle": "PET Brain Imaging in Multiple Sclerosis, Alzheimer's Disease, and Other Neurological and Neuropsychiatric Diseases"
+          "nctId": "NCT06639282",
+          "briefTitle": "Repurposing Siponimod for Alzheimer's Disease"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2016-05-02"
+            "date": "2025-08-26"
           },
           "primaryCompletionDateStruct": {
-            "date": "2027-12-31"
+            "date": "2029-10"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Brigham and Women's Hospital"
+            "name": "St. Joseph's Hospital and Medical Center, Phoenix"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Multiple Sclerosis",
-            "Alzheimer's Disease"
+            "Alzheimer Disease",
+            "Mild Alzheimer Disease",
+            "MCI With Increased Risk for Alzheimer Disease",
+            "Cognitive Impairment, Mild"
           ]
         },
         "designModule": {
           "studyType": "INTERVENTIONAL",
           "phases": [
-            "PHASE1",
             "PHASE2"
           ],
           "enrollmentInfo": {
-            "count": 250
+            "count": 105
           }
         }
       }
@@ -41,27 +42,27 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT06467539",
-          "briefTitle": "Novel Augmentation of DAOIB and Antioxidant for Early Dementia"
+          "nctId": "NCT06362707",
+          "briefTitle": "Fasudil Trial for Treatment of Early Alzheimer's Disease (FEAD)"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2024-06-19"
+            "date": "2024-08-01"
           },
           "primaryCompletionDateStruct": {
-            "date": "2027-05"
+            "date": "2028-01-01"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Chang Gung Memorial Hospital"
+            "name": "Helse Stavanger HF"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Alzheimer Disease",
-            "Mild Cognitive Impairment"
+            "Cognitive Decline, Mild",
+            "Alzheimer Disease"
           ]
         },
         "designModule": {
@@ -70,7 +71,189 @@
             "PHASE2"
           ],
           "enrollmentInfo": {
-            "count": 80
+            "count": 200
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06976203",
+          "briefTitle": "A Study to Evaluate the Efficacy and Safety of KarXT + KarX-EC for Cognitive Impairment in Alzheimer's Disease (MINDSET 2)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-07-21"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-09-11"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Bristol-Myers Squibb"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alzheimer's Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 586
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07158905",
+          "briefTitle": "AV-1980R (Tau Vaccine) in Preclinical Alzheimer's Disease (TAURUS-1980)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-06-23"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2029-06-15"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Institute for Molecular Medicine"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alzheimer Disease",
+            "Preclinical Alzheimer's Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 48
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07580703",
+          "briefTitle": "A Phase I Study of [18F]Flortaucipir PET Imaging in Chinese Subjects: Safety, Pharmacokinetics, Biodistribution, Radiation Dosimetry, and Preliminary Diagnostic Efficacy"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-04-23"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2026-12-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Eli Radiopharma"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "AD - Alzheimer's Disease",
+            "MCI"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 18
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07011732",
+          "briefTitle": "A Phase 3 Study to Evaluate the Safety and Efficacy of KarXT + KarX-EC for the Treatment of Agitation Associated With Alzheimer's Disease (ADAGIO-1)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-07-10"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-11-24"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Bristol-Myers Squibb"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alzheimer Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 426
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04570085",
+          "briefTitle": "Effect of CAFfeine on Cognition in Alzheimer's Disease"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2021-03-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-12"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "University Hospital, Lille"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Alzheimer Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 248
           }
         }
       }
@@ -111,194 +294,7 @@
           }
         }
       }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07284472",
-          "briefTitle": "Safety and Efficacy of EXV-802 and EXV-801 in the Treatment of Agitation in Alzheimer's Disease Dementia"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2026-02-02"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2029-01"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Exciva GmbH"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Agitation Associated With Alzheimer's Disease Dementia"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2",
-            "PHASE3"
-          ],
-          "enrollmentInfo": {
-            "count": 300
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07787169",
-          "briefTitle": "A Master Protocol Studying Multiple Amyloid-Targeting Therapies in Healthy Participants and Participants With Alzheimer's Disease"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2026-09-09"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2028-07"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Eli Lilly and Company"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Alzheimer Disease",
-            "Amyloid",
-            "Plaque, Amyloid",
-            "Healthy Volunteers"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE1"
-          ],
-          "enrollmentInfo": {
-            "count": 179
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06189963",
-          "briefTitle": "Clinical Study of SNK01 in Participants With Moderate Alzheimer's Disease"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2023-11-21"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2028-03"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "NKGen Biotech, Inc."
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Moderate Alzheimer Disease"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE1",
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 36
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07758595",
-          "briefTitle": "A Study to Evaluate the Safety, Pharmacokinetics, and Pharmacodynamics of DNL921 in Healthy Participants and Participants With Alzheimer's Disease"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2026-08-07"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2030-04"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Denali Therapeutics Inc."
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Alzheimer's Disease",
-            "Healthy Participants"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE1"
-          ],
-          "enrollmentInfo": {
-            "count": 178
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07386730",
-          "briefTitle": "A Study of Psychedelics in Healthy Older Adults With Low Well-being"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2026-06-01"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2030-02"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Jennifer Mitchell"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Anhedonia in Healthy Volunteers",
-            "Older Adults (50-90 Years)"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE1"
-          ],
-          "enrollmentInfo": {
-            "count": 80
-          }
-        }
-      }
     }
   ],
-  "nextPageToken": "ZVNj7o2Elu8o3lpySIqj5abumpOQJJxsYPCl2fQW"
+  "nextPageToken": "ZVNj7o2Elu8o3lp9D4qg56mtmpOQJJxuY_Sg3_cW"
 }

@@ -3,137 +3,26 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT06798207",
-          "briefTitle": "A Clinical Trial of TQB2102 for Injection in Gynecological Tumors With Recurrent/Metastatic Advanced"
+          "nctId": "NCT05367635",
+          "briefTitle": "A Study of SKB315 in Patients With Advanced Solid Tumors"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2025-03-13"
+            "date": "2022-03-16"
           },
           "primaryCompletionDateStruct": {
-            "date": "2026-05"
+            "date": "2026-06-30"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Chia Tai Tianqing Pharmaceutical Group Nanjing Shunxin Pharmaceutical Co., Ltd."
+            "name": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Gynecological Tumors"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 170
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07209111",
-          "briefTitle": "A Clinical Study of Calderasib (MK-1084) in People With Advanced Solid Tumors (MK-1084-014)"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2025-12-04"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2032-04-09"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Merck Sharp & Dohme LLC"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Neoplasm Malignant"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 150
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT04974671",
-          "briefTitle": "Trial Of Stereotactic Body Radiation Therapy (SBRT) for Oligoprogression on Immune Checkpoint Inhibitors (ICI) in Metastatic Renal Cell Carcinoma"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2023-12-22"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2027-01-01"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Yale University"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Renal Cell Carcinoma",
-            "Metastatic Renal Cell Carcinoma",
-            "Oligoprogressive",
-            "Progression"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 30
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07569263",
-          "briefTitle": "IL-8 Receptor Modified Patient-Derived Activated CD70 CAR T Cell Therapy in Adults With Brain Metastases"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2026-10-13"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2029-12"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "University of Florida"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Brain Metastases"
+            "Advanced Solid Tumors"
           ]
         },
         "designModule": {
@@ -142,7 +31,7 @@
             "PHASE1"
           ],
           "enrollmentInfo": {
-            "count": 12
+            "count": 246
           }
         }
       }
@@ -150,35 +39,36 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT07775287",
-          "briefTitle": "Study of Petosemtamab Plus Chemotherapy Versus Cetuximab or Bevacizumab Plus Chemotherapy in RAS and BRAF Wild Type, Recurrent, Unresectable or Metastatic Colorectal Cancer (LiGeR-CRC2)"
+          "nctId": "NCT03150576",
+          "briefTitle": "Platinum and Polyadenosine 5'Diphosphoribose Polymerisation Inhibitor for Neoadjuvant Treatment of Triple Negative Breast Cancer and/or Germline BRCA Positive Breast Cancer"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2026-10-07"
+            "date": "2016-05"
           },
           "primaryCompletionDateStruct": {
-            "date": "2029-03-30"
+            "date": "2024-06"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Genmab"
+            "name": "Cambridge University Hospitals NHS Foundation Trust"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Colorectal Cancer"
+            "Breast Cancer"
           ]
         },
         "designModule": {
           "studyType": "INTERVENTIONAL",
           "phases": [
+            "PHASE2",
             "PHASE3"
           ],
           "enrollmentInfo": {
-            "count": 600
+            "count": 780
           }
         }
       }
@@ -186,103 +76,27 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT06757621",
-          "briefTitle": "Hypofractionated Postoperative Regional Nodal Irradiation for Patients With Intermediate-risk Breast Cancer"
+          "nctId": "NCT05240950",
+          "briefTitle": "Anti-CEA CAR-T Cells to Treat Colorectal Liver Metastases"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2024-10-10"
+            "date": "2022-08-25"
           },
           "primaryCompletionDateStruct": {
-            "date": "2029-11-01"
+            "date": "2023-12-25"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Cancer Institute and Hospital, Chinese Academy of Medical Sciences"
+            "name": "Changhai Hospital"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Breast Carcinoma"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE3"
-          ],
-          "enrollmentInfo": {
-            "count": 3142
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06162221",
-          "briefTitle": "Study of RAS(ON) Inhibitors in Patients With Advanced RAS-mutated NSCLC"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2024-01-18"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2027-06"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Revolution Medicines, Inc."
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Non-Small Cell Lung Cancer, NSCLC",
-            "KRAS, NRAS, HRAS-mutated NSCLC",
-            "KRAS G12C-mutated Solid Tumors, Lung Cancer",
-            "Lung Cancer Stage IV, Advanced Solid Tumor, Cancer",
-            "RAS G12D-mutated NSCLC"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE1",
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 616
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT07527221",
-          "briefTitle": "Safety and Tolerability of ZE74-0282 in Healthy Volunteers"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2026-04-16"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2026-11"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Eilean Therapeutics AU Pty Ltd"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Healthy Volunteers"
+            "Colorectal Cancer",
+            "Metastatic Liver Cancer"
           ]
         },
         "designModule": {
@@ -291,7 +105,7 @@
             "PHASE1"
           ],
           "enrollmentInfo": {
-            "count": 64
+            "count": 18
           }
         }
       }
@@ -299,62 +113,28 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT05988814",
-          "briefTitle": "Trial Evaluating the Efficacy and the Safety of FOLFIRINOX3 Treatment in Patients With Unresectable Locally Advanced or Metastatic Pancreatic Cancer in First Line of Chemotherapy"
+          "nctId": "NCT07441291",
+          "briefTitle": "CD19 CAR-T vs DLI for Post-HSCT MRD in Ph- ALL: A RCT"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2024-01-24"
+            "date": "2025-11-30"
           },
           "primaryCompletionDateStruct": {
-            "date": "2029-07-24"
+            "date": "2027-12-30"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Centre Georges Francois Leclerc"
+            "name": "Peking University People's Hospital"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Metastatic Pancreatic Cancer"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 90
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06428019",
-          "briefTitle": "A Study to Evaluate the Risk of Tumor Lysis Syndrome (TLS) in Adult Participants Receiving Oral Venetoclax in Combination With Intravenously Infused Obinutuzumab or Oral Acalabrutinib for Previously Untreated Chronic Lymphocytic Leukemia (CLL)"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2024-08-05"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2028-03"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "AbbVie"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Chronic Lymphocytic Leukemia"
+            "B ALL",
+            "Allogenetic Hematopoietic Stem Cell Transplantation",
+            "MRD-positive"
           ]
         },
         "designModule": {
@@ -363,7 +143,7 @@
             "PHASE3"
           ],
           "enrollmentInfo": {
-            "count": 170
+            "count": 70
           }
         }
       }
@@ -371,27 +151,26 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT07101744",
-          "briefTitle": "Iparomlimab and Tuvonralimab Combined With Nimotuzumab in Recurrent or Metastatic NPC After First-line Treatment Failure: A Single-arm Phase IIa Clinical Trial"
+          "nctId": "NCT06710288",
+          "briefTitle": "A Phase 2, Open-label, Single-arm Study Of Autologous M-CENK Adoptive Cell Therapy And N-803 (IL-15 Superagonist) In Combination With Gemcitabine In Participants With Recurrent Platinum-Resistant High-Grade Ovarian Cancer"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2025-10-17"
+            "date": "2024-11-06"
           },
           "primaryCompletionDateStruct": {
-            "date": "2028-07-16"
+            "date": "2027-05"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Sun Yat-sen University"
+            "name": "ImmunityBio, Inc."
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Nasopharyngeal Carcinoma (NPC)",
-            "First-line Treatment Failure Nasopharyngeal Carcinoma"
+            "Platinum-resistant Ovarian Cancer"
           ]
         },
         "designModule": {
@@ -400,7 +179,7 @@
             "PHASE2"
           ],
           "enrollmentInfo": {
-            "count": 41
+            "count": 20
           }
         }
       }
@@ -408,176 +187,375 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT05602363",
-          "briefTitle": "AS-1763 in Patients With Previously Treated CLL/SLL or Non-Hodgkin Lymphoma"
+          "nctId": "NCT06992583",
+          "briefTitle": "Targeted Anti-CEA CAR-T Immunotherapy for Advanced Lung Cancer"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2023-08-01"
+            "date": "2025-05-08"
           },
           "primaryCompletionDateStruct": {
-            "date": "2027-09"
+            "date": "2028-02-29"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Carna Biosciences, Inc."
+            "name": "Chongqing Precision Biotech Co., Ltd"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "B-cell Malignancy",
-            "Chronic Lymphocytic Leukemia",
-            "Small Lymphocytic Lymphoma",
-            "Waldenstrom Macroglobulinemia",
-            "Mantle Cell Lymphoma",
-            "Marginal Zone Lymphoma",
-            "Follicular Lymphoma",
-            "Non-Hodgkin Lymphoma"
+            "Advanced Lung Cancer"
           ]
         },
         "designModule": {
           "studyType": "INTERVENTIONAL",
           "phases": [
             "PHASE1"
-          ],
-          "enrollmentInfo": {
-            "count": 120
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT04851119",
-          "briefTitle": "Tegavivint for the Treatment of Recurrent or Refractory Solid Tumors, Including Lymphomas and Desmoid Tumors"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2021-11-08"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2028-06-30"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Children's Oncology Group"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Colorectal Carcinoma",
-            "Endometrial Carcinoma",
-            "Melanoma",
-            "Neuroblastoma",
-            "Ovarian Carcinoma",
-            "Pancreatic Ductal Adenocarcinoma",
-            "Recurrent Desmoid Fibromatosis",
-            "Recurrent Ewing Sarcoma",
-            "Recurrent Hepatoblastoma",
-            "Recurrent Hepatocellular Carcinoma",
-            "Recurrent Malignant Solid Neoplasm",
-            "Recurrent Non-Hodgkin Lymphoma",
-            "Recurrent Osteosarcoma",
-            "Refractory Desmoid Fibromatosis",
-            "Refractory Ewing Sarcoma",
-            "Refractory Hepatoblastoma",
-            "Refractory Hepatocellular Carcinoma",
-            "Refractory Malignant Solid Neoplasm",
-            "Refractory Non-Hodgkin Lymphoma",
-            "Refractory Osteosarcoma",
-            "Solid Pseudopapillary Neoplasm of the Pancreas",
-            "Wilms Tumor"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE1",
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 147
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06780098",
-          "briefTitle": "Substudy 01I: A Study of Investigational Agents in Participants With Previously Treated Stage IV Squamous Non-small Cell Lung Cancer (NSCLC) (MK-3475-01I/KEYMAKER-U01I)"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2025-05-28"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2032-03-02"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Merck Sharp & Dohme LLC"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Lung Neoplasm"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 144
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT03800693",
-          "briefTitle": "2 Versus 6 Hour Oxaliplatin Infusions in Patients With Gastrointestinal Cancers"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2019-03-14"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2027-08-05"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Emory University"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Malignant Digestive System Neoplasm"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
           ],
           "enrollmentInfo": {
             "count": 60
           }
         }
       }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06732505",
+          "briefTitle": "A Phase I Study to Assess the Safety and Efficacy of [225Ac]Ac-DOTATATE in Patients With SSTR+ GEP-Nens"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2024-09-29"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2025-12-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Peking University Cancer Hospital & Institute"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Neuroendocrine Neoplasm"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 36
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06047197",
+          "briefTitle": "Phase I Clinical Trial of RC19D2 Cell Injection in the Treatment of Diffuse Large B-cell Lymphoma"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-09-05"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2026-09-05"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Beijing Yongtai Ruike Biotechnology Company Ltd"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Recurrent Diffuse Large B-Cell Lymphoma",
+            "Refractory Diffuse Large B-cell Lymphoma"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 25
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04574960",
+          "briefTitle": "Neoadjuvant Upper Tract Invasive Cancer Trial (NAUTICAL)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2021-02-08"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-12"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "University Health Network, Toronto"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Bladder Cancer",
+            "Bladder Urothelial Carcinoma"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "enrollmentInfo": {
+            "count": 14
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05734560",
+          "briefTitle": "D2C7-IT and 2141-V11 in Newly Diagnosed GBM Patients"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-09-06"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2026-10-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Darell Bigner"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Newly Diagnosed MGMT Unmethylated Glioblastoma"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 50
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05038150",
+          "briefTitle": "Study of SGN1 in Patients With Advanced Solid Tumor"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-01-16"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-01-18"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Guangzhou Sinogen Pharmaceutical Co., Ltd"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Solid Tumor"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 70
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07139990",
+          "briefTitle": "Personalized Radiotherapy for Individualized Treatment Strategies and Monitoring (PRISM)"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-10-28"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2030-09-01"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "University of Texas Southwestern Medical Center"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Small Cell Lung Cancer Extensive Stage",
+            "Brain Metastases",
+            "Solid Tumor, Adult",
+            "Thoracic Cancer",
+            "Sarcoma,Soft Tissue",
+            "HNPCC"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 105
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06449313",
+          "briefTitle": "Neoadjuvant Chemo-Immunotherapy and Surgical Resection in Locally Advanced Non-small Cell Lung Cancer With N3 Lymph Node or Other High Risk Features"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-11"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-12"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Georgetown University"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Non-small Cell Lung Cancer Stage III"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 21
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06572813",
+          "briefTitle": "Bortezomib Combined with PD-1 MAb and MFOLFIRINOX for Metastatic Pancreatic Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2024-11-15"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2026-09-01"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "First Affiliated Hospital of Zhejiang University"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pancreas Cancer"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 63
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04131413",
+          "briefTitle": "HPV DNA Vaccine Via Electroporation for HPV16 Positive Cervical Neoplasia"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2020-09-14"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-12"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Human Papillomavirus Type 16",
+            "Cervical Intraepithelial Neoplasia Grade II",
+            "Cervical Intraepithelial Neoplasia, Grade III"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 48
+          }
+        }
+      }
     }
   ],
-  "nextPageToken": "ZVNj7o2Elu8o3lpySIqj5abumpOQJJxqYfem0A"
+  "nextPageToken": "ZVNj7o2Elu8o3lp9D4qg56mtmpOQJJxrY_Ki0A"
 }
