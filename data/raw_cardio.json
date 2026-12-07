@@ -3,26 +3,65 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT06963320",
-          "briefTitle": "Phase II Clinical Study of H001 Capsule in the Prevention of Venous Thromboembolism After Total Knee Arthroplasty"
+          "nctId": "NCT05871606",
+          "briefTitle": "Inhaled Nitric Oxide in Acute Ischemic Stroke Patients Undergoing Mechanical Thrombectomy"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2025-01-20"
+            "date": "2026-04-16"
           },
           "primaryCompletionDateStruct": {
-            "date": "2025-06-30"
+            "date": "2028-08-01"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Livzon Pharmaceutical Group Inc."
+            "name": "Wake Forest University Health Sciences"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Circulatory Disease"
+            "Cerebrovascular Disorders",
+            "Acute Cerebrovascular Disease"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 36
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07837934",
+          "briefTitle": "Colchicine for Primary Prevention of Cardiovascular Disease in Adults With Type 2 Diabetes"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-07-24"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-07-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Tan Tock Seng Hospital"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Type 2 Diabetes Mellitus (T2DM)",
+            "Atherosclerosis",
+            "Cardiovascular Diseases"
           ]
         },
         "designModule": {
@@ -31,7 +70,7 @@
             "PHASE2"
           ],
           "enrollmentInfo": {
-            "count": 320
+            "count": 300
           }
         }
       }
@@ -39,36 +78,72 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT06588413",
-          "briefTitle": "Olanzapine 2.5 vs 5 mg in Quadruplet Nausea/Vomiting Prophylaxis Before High-Dose Melphalan"
+          "nctId": "NCT05646381",
+          "briefTitle": "A Multicenter Trial Assessing the Impact of Lipoprotein(a) Lowering With Pelacarsen (TQJ230) on the Progression of Calcific Aortic Valve Stenosis"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2024-09-17"
+            "date": "2024-03-07"
           },
           "primaryCompletionDateStruct": {
-            "date": "2027-10"
+            "date": "2030-03-12"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Augusta University"
+            "name": "Novartis Pharmaceuticals"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Aortic Stenosis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 502
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05892393",
+          "briefTitle": "Imaging Study of [89Zr]DFO-YS5 for Detecting CD46 Positive Malignancy in Multiple Myeloma"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-06-16"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-01-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Robert Flavell, MD, PhD"
           }
         },
         "conditionsModule": {
           "conditions": [
             "Multiple Myeloma",
-            "Autologous Stem Cell Transplantation"
+            "Plasma Cell Myeloma"
           ]
         },
         "designModule": {
           "studyType": "INTERVENTIONAL",
           "phases": [
-            "PHASE3"
+            "PHASE1"
           ],
           "enrollmentInfo": {
-            "count": 172
+            "count": 20
           }
         }
       }
@@ -76,253 +151,26 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT04217421",
-          "briefTitle": "Cerebrum and Cardiac Protection With Allopurinol in Neonates With Critical Congenital Heart Disease Requiring Cardiac Surgery With Cardiopulmonary Bypass"
+          "nctId": "NCT05852704",
+          "briefTitle": "SGLT2 Inhibitor TrEatment iN Patients Awaiting cOronary arTery bYpass Surgery to Reduce Post-opErative AF"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2020-02-14"
+            "date": "2024-04-04"
           },
           "primaryCompletionDateStruct": {
-            "date": "2026-10-31"
+            "date": "2027-12-04"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "dr. M.J.N.L. Benders"
+            "name": "Region \u00d6rebro County"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Congenital Heart Disease in Children",
-            "Neuroprotection"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE3"
-          ],
-          "enrollmentInfo": {
-            "count": 236
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT04525144",
-          "briefTitle": "EGb 761 in the Syndrome of MCI With Concomitant CVD"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2020-10-26"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2025-12"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "National Neuroscience Institute"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Mild Cognitive Impairment",
-            "Cerebrovascular Disease"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 134
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT05299424",
-          "briefTitle": "A Study of CM336 in Patients With Relapsed or Refractory Multiple Myeloma"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2022-08-09"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2026-12"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "Keymed Biosciences Co.Ltd"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Multiple Myeloma"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE1",
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 48
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06645691",
-          "briefTitle": "Hyperpolarized MR Imaging With Carbon-13 Pyruvate in the Human Body"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2024-10-17"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2028-05-31"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "National Heart Centre Singapore"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Heart Failure",
-            "Cardiometabolic Syndrome",
-            "Cancer Diagnosis",
-            "Cardiovascular Diseases",
-            "Healthy Volunteers"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 200
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT03206060",
-          "briefTitle": "Lu-177-DOTATATE (Lutathera) in Therapy of Inoperable Pheochromocytoma/ Paraganglioma"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2017-10-10"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2030-01-01"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "National Cancer Institute (NCI)"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Pheochromocytoma",
-            "Paraganglioma",
-            "Neuroendocrine Tumors",
-            "Neuroendocrine Neoplasms"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 130
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT06067438",
-          "briefTitle": "Amiodarone for the Prevention of Atrial Fibrillation After Minimally Invasive Esophagectomy in Patients With Esophageal Cancer"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2024-06-21"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2027-08-30"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "OHSU Knight Cancer Institute"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Atrial Fibrillation",
-            "Esophageal Carcinoma"
-          ]
-        },
-        "designModule": {
-          "studyType": "INTERVENTIONAL",
-          "phases": [
-            "PHASE2"
-          ],
-          "enrollmentInfo": {
-            "count": 90
-          }
-        }
-      }
-    },
-    {
-      "protocolSection": {
-        "identificationModule": {
-          "nctId": "NCT05174052",
-          "briefTitle": "Dapagliflozin in Patients With Atrial Fibrillation (DAPA-AF)"
-        },
-        "statusModule": {
-          "overallStatus": "RECRUITING",
-          "startDateStruct": {
-            "date": "2022-06-01"
-          },
-          "primaryCompletionDateStruct": {
-            "date": "2027-04"
-          }
-        },
-        "sponsorCollaboratorsModule": {
-          "leadSponsor": {
-            "name": "University of Oklahoma"
-          }
-        },
-        "conditionsModule": {
-          "conditions": [
-            "Diabetes Mellitus",
+            "Chronic Coronary Syndrome",
             "Atrial Fibrillation"
           ]
         },
@@ -332,7 +180,7 @@
             "PHASE3"
           ],
           "enrollmentInfo": {
-            "count": 28
+            "count": 800
           }
         }
       }
@@ -340,40 +188,194 @@
     {
       "protocolSection": {
         "identificationModule": {
-          "nctId": "NCT06215378",
-          "briefTitle": "Antagonization of Heparin With Protamine Sulfate After TAVI"
+          "nctId": "NCT02797366",
+          "briefTitle": "Proton Radiotherapy for Primary Central Nervous System Tumours in Adults"
         },
         "statusModule": {
           "overallStatus": "RECRUITING",
           "startDateStruct": {
-            "date": "2025-05-25"
+            "date": "2015-08"
           },
           "primaryCompletionDateStruct": {
-            "date": "2027-03-01"
+            "date": "2020-07"
           }
         },
         "sponsorCollaboratorsModule": {
           "leadSponsor": {
-            "name": "Assistance Publique - H\u00f4pitaux de Paris"
+            "name": "Uppsala University"
           }
         },
         "conditionsModule": {
           "conditions": [
-            "Aortic Valve Stenosis",
-            "Heart Valve Diseases"
+            "Central Nervous System Tumour",
+            "Arteriovenous Malformation"
           ]
         },
         "designModule": {
           "studyType": "INTERVENTIONAL",
           "phases": [
-            "PHASE3"
+            "PHASE2"
           ],
           "enrollmentInfo": {
-            "count": 940
+            "count": 500
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07221032",
+          "briefTitle": "FT836 CAR T-cell Therapy in Combination With Daratumumab in Patients With Relapsed and/or Refractory Multiple Myeloma"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2026-08-05"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-03"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Medical College of Wisconsin"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Relapse Multiple Myeloma",
+            "Refractory Multiple Myeloma"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1"
+          ],
+          "enrollmentInfo": {
+            "count": 12
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06971380",
+          "briefTitle": "Study of HBI0101 (NXC-201) CAR-T Therapy in Multiple Myeloma and Light-Chain Amyloidosis"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-03-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2028-05-15"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Polina Stepensky"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Multiple Myeloma, Refractory to Standard Treatment",
+            "Multiple Myeloma, Relapsed",
+            "Light Chain Amyloidosis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 180
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT06752720",
+          "briefTitle": "Intracerebral Autologous Stem Cell Therapy for Chronic Stroke Patients"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2024-12-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2025-12-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Hokkaido University Hospital"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Stroke",
+            "Stroke, Ischemic",
+            "Stroke; Sequelae"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 8
+          }
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04696523",
+          "briefTitle": "Effect of Xenon on Brain Injury After Aneurysmal Subarachnoid Hemorrhage"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2025-04-22"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2029-12-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Turku University Hospital"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Subarachnoid Hemorrhage, Aneurysmal",
+            "Cerebral Injury",
+            "Cerebral Ischemia",
+            "Cerebral Infarction",
+            "Cardiac Event",
+            "Cardiac Failure"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 160
           }
         }
       }
     }
   ],
-  "nextPageToken": "ZVNj7o2Elu8o3lp9D4qg56mtmpOQJJxsZPal2_g"
+  "nextPageToken": "ZVNj7o2Elu8o3lp9WIql577umpOQJJxrYfGi2vg"
 }
